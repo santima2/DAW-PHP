@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="../css/respuestaSolicitarFolleto.css" title="Estilo principal">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="alternate stylesheet" type="text/css" href="../cssalt/respuestaSolicitarFolletoOsc.css" title="Estilo oscuro">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/respuestaSolicitarFolletoCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/respuestaSolicitarFolletoLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+        <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/respuestaSolicitarFolletoContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+<body class="logged-in">
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href=",,/index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="indexVerificado.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                    <li><a href="misMensajes.html">💬 Mensajes</a></li>
+                    <li class="user-menu"><a href="usuarioRegistrado.html">👤 Mi Cuenta</a></li>
+                    <li><a href="../index.html">🚪 Cerrar Sesión</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="../html/indexVerificado.html" method="get" class="login-form">
+                <input id="usuario" name="usuario" placeholder="Usuario">
+                <input id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+                <a href="html/registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+    <main class="respuesta-main">
+        <div class="mensaje-exito">
+            <h1>Su folleto ha sido solicitado correctamente</h1>
+        </div>
+
+        <div class="resumen-container">
+            <h2 class="resumen-titulo">Resumen de su pedido</h2>
+            <ul class="detalles-lista">
+                <li class="detalle-item"><span class="detalle-label">Nombre:</span> <span class="detalle-valor">xxxx</span></li>
+                <li class="detalle-item"><span class="detalle-label">Email:</span> <span class="detalle-valor">xxxx</span></li>
+                <li class="detalle-item"><span class="detalle-label">Telefono:</span> <span class="detalle-valor">xxxx</span></li>
+                <li class="detalle-item"><span class="detalle-label">Direccin:</span> <span class="detalle-valor">xxxx xxxx xxxx ...</span></li>
+                <li class="detalle-item"><span class="detalle-label">Color de portada:</span><input type="color" value="#000000" disabled class="color-preview"></li>
+                <li class="detalle-item"><span class="detalle-label">Numero copias:</span> <span class="detalle-valor">x</span></li>
+                <li class="detalle-item"><span class="detalle-label">Resolucion:</span> <span class="detalle-valor">xxxx</span></li>
+                <li class="detalle-item"><span class="detalle-label">Anuncio seleccionado:</span> <span class="detalle-valor">xxxxx</span></li>
+                <li class="detalle-item"><span class="detalle-label">Fecha recepción:</span> <span class="detalle-valor">xx/xx/xxxx</span></li>
+                <li class="detalle-item"><span class="detalle-label">Impresion a color:</span> <span class="detalle-valor">x</span></li>
+                <li class="detalle-item"><span class="detalle-label">Incluir precio:</span> <span class="detalle-valor">x</span></li>
+            </ul>
+        </div>
+
+        <div class="coste-container">
+            <h2 class="coste-total">Coste folleto: xx</h2>
+        </div>
+        <script src="../js/registrado.js"></script>
+    </main>
+        <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+        <footer class="main-footer"></footer>
+
+</body>
+</html>

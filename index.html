@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Sitio de Anuncios</title>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" type="text/css" href="css/index.css" title="Estilo principal">
+    <link rel ="alternate stylesheet" type="text/css" href="cssalt/indexOsc.css" title="Estilo oscuro">
+    <link rel ="alternate stylesheet" type="text/css" href="cssContraste/indexCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="cssLetra/indexLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="cssLetra/stylesLetra.css" title="Estilo letra grande">
+    <link rel="stylesheet" href="cssImprimir/IndexPrint.css" media="print">
+    <link rel="alternate stylesheet" type="text/css" href="cssLetraConst/indexContLetra.css" title="Estilo letra grande contrastado">
+</head>
+<body>
+    
+   <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="index.html" class="logo-link">
+                    <img src="icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">🏡 Inicio</a></li>
+                    <li><a href="html/busqueda.html">🔍 Buscar</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="html/indexVerificado.html" method="get" class="login-form">
+                <!-- sin type para que la validación la haga JS -->
+                <input id="usuario" name="usuario" placeholder="Usuario">
+                <input id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+                <a href="html/registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+
+    <main id="main-content">
+        <section class="anuncios-section">
+            <article class="busqueda">
+                <input id="busquedaInput" type="search" placeholder="Buscar anuncios..." aria-label="Buscar">
+                <a href="html/busqueda.html"><button type="button" class="btn btn-search">Buscar</button></a>
+            </article>
+            
+            <div class="anuncios-index">
+                <article class="anuncio">
+                    <a href="html/anuncio.html" class="anuncio-link">
+                        <h2>Titulo anuncio 1</h2>
+                    </a>
+                    <p class="anuncio-info">
+                        <span> Fecha: xx/xx/xxxx</span>
+                        <span> Ciudad: xxxx</span>
+                        <span> País: xxxx</span>
+                        <span class="precio"> Precio: xx,xx €</span>
+                    </p>
+                    <a href="html/anuncio.html" class="anuncio-img">
+                        <img src="icons/cactus.jpeg" alt="Foto anuncio 1">
+                    </a>
+                </article>
+
+                <article class="anuncio">
+                    <a href="html/anuncio.html" class="anuncio-link">
+                        <h2>Titulo anuncio 2</h2>
+                    </a>
+                    <p class="anuncio-info">
+                        <span> Fecha: xx/xx/xxxx</span>
+                        <span> Ciudad: xxxx</span>
+                        <span> País: xxxx</span>
+                        <span class="precio"> Precio: xx,xx €</span>
+                    </p>
+                    <a href="html/anuncio.html" class="anuncio-img">
+                        <img src="icons/cactus.jpeg" alt="Foto anuncio 2">
+                    </a>
+                </article>
+
+                <article class="anuncio">
+                    <a href="html/anuncio.html" class="anuncio-link">
+                        <h2>Titulo anuncio 3</h2>
+                    </a>
+                    <p class="anuncio-info">
+                        <span> Fecha: xx/xx/xxxx</span>
+                        <span> Ciudad: xxxx</span>
+                        <span> País: xxxx</span>
+                        <span class="precio"> Precio: xx,xx €</span>
+                    </p>
+                    <a href="html/anuncio.html" class="anuncio-img">
+                        <img src="icons/cactus.jpeg" alt="Foto anuncio 3">
+                    </a>
+                </article>
+
+                <article class="anuncio">
+                    <a href="html/anuncio.html" class="anuncio-link">
+                        <h2>Titulo anuncio 4</h2>
+                    </a>
+                    <p class="anuncio-info">
+                        <span> Fecha: xx/xx/xxxx</span>
+                        <span> Ciudad: xxxx</span>
+                        <span> País: xxxx</span>
+                        <span class="precio"> Precio: xx,xx €</span>
+                    </p>
+                    <a href="html/anuncio.html" class="anuncio-img">
+                        <img src="icons/cactus.jpeg" alt="Foto anuncio 4">
+                    </a>
+                </article>
+
+                <article class="anuncio">
+                    <a href="html/anuncio.html" class="anuncio-link">
+                        <h2>Titulo anuncio 5</h2>
+                    </a>
+                    <p class="anuncio-info">
+                        <span></span> Fecha: xx/xx/xxxx</span>
+                        <span></span> Ciudad: xxxx</span>
+                        <span> País: xxxx</span>
+                        <span class="precio"> Precio: xx,xx €</span>
+                    </p>
+                    <a href="html/anuncio.html" class="anuncio-img">
+                        <img src="icons/cactus.jpeg" alt="Foto anuncio 5">
+                    </a>
+                </article>
+            </div>
+        </section>
+    <script src="js/registrado.js"></script>
+    </main>
+
+        <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+    <footer class="main-footer"></footer>
+</body>
+</html>

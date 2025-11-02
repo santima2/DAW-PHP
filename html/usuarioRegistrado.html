@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="../css/usuarioRegistrado.css" title="Estilo principal">
+    <link rel="stylesheet" type="text/css" href="../css/styles.css">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssalt/usuarioRegistradoOsc.css" title="Estilo oscuro">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/usuarioRegistradoCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/usuarioRegistradoLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+    <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/usuarioRegistradoContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+<body class="logged-in">
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="../index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="indexVerificado.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                    <li><a href="misMensajes.html">💬 Mensajes</a></li>
+                    <li class="user-menu"><a href="usuarioRegistrado.html">👤 Mi Cuenta</a></li>
+                    <li><a href="../index.html">🚪 Cerrar Sesión</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="../html/indexVerificado.html" method="get" class="login-form">
+                <input id="usuario" name="usuario" placeholder="Usuario">
+                <input id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+                <a href="html/registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+    <main class="usuario-main">
+        <h1 class="usuario-titulo">Menú de Usuario Registrado</h1>
+
+        <section class="seccion-usuario">
+            <h3 class="seccion-titulo">Gestion de cuenta</h3>
+            <ul class="lista-opciones">
+                <li class="opcion-item"><form class="form-inline"><label for="nombre">Cambiar nombre de usuario</label> <input type="text"  required><button class="btn-cambiar">Cambiar</button></form></li>
+                <li class="opcion-item"><form class="form-inline"><label for="nombre">Cambiar Contraseña</label> <input type="password" required><button class="btn-cambiar">Cambiar</button></form></li>
+                <li class="opcion-item"><form class="form-inline"><label for="nombre">Cambiar email</label> <input type="email" required><button class="btn-cambiar">Cambiar</button></form></li>
+                <li class="opcion-item">
+                    <form class="form-inline">
+                        <label for="sexo">Cambiar Sexo</label>
+                        <select name="genero" id="selectorgenero">
+                            <option value="otro">Otro</option>
+                            <option value="Hombre">Hombre</option>
+                            <option value="Mujer">Mujer</option>
+                        </select>
+                        <button class="btn-cambiar">Cambiar</button>
+                    </form>
+                </li>
+
+                <li class="opcion-item">
+                    <form class="form-inline">
+                        <label for="fechanac">Cambiar Fecha Nacimiento</label>
+                        <input type="date" required>
+                        <button class="btn-cambiar">Cambiar</button>
+                    </form>
+                </li>
+
+                <li class="opcion-item">
+                    <form class="form-inline">
+                        <label for="ciudad">Cambiar Ciudad</label>
+                        <input type="text" required>
+                        <label for="pais">Cambiar Pais de residencia</label>
+                        <input type="text" required>
+                        <button class="btn-cambiar">Cambiar</button>
+                    </form>
+                </li>
+                <li class="opcion-item">
+                    <form class="form-inline">
+                        <label for="fotoperfil">Cambiar Foto de Perfil</label>
+                        <input type="file" id="fotoperfilusuario">
+                        <button class="btn-cambiar">Cambiar</button>
+                    </form>
+                </li>
+                <li class="opcion-item"><a href="Error404.html" class="link-opcion link-danger">Darse de baja</a></li>
+            </ul>
+        </section>
+
+        <section class="seccion-usuario">
+            <h3 class="seccion-titulo">Gestion de anuncios</h3>
+            <ul class="lista-opciones">
+                <li class="opcion-item"><a href="anuncio.html" class="link-opcion">Visualizar anuncio 1</a></li>
+                <li class="opcion-item"><a href="anuncio.html" class="link-opcion">Visualizar anuncio 2</a></li>
+                <li class="opcion-item"><a href="anuncio.html" class="link-opcion">Visualizar anuncio 3</a></li>
+                <li class="opcion-item"><a href="Error404.html" class="link-opcion">Crear nuevo anuncio</a></li>
+            </ul>
+        </section>
+
+        <section class="seccion-usuario">
+            <h3 class="seccion-titulo">Gestion de mensajes</h3>
+            <ul class="lista-opciones">
+                <li class="opcion-item"><a href="misMensajes.html" class="link-opcion">Visualizar mensajes enviados y recibidos</a></li>
+            </ul>
+        </section>
+
+        <section class="seccion-usuario">
+            <h3 class="seccion-titulo">Servicios adicionales</h3>
+            <ul class="lista-opciones">
+                <li class="opcion-item"><a href="solicitarFolleto.html" class="link-opcion">Solicitar folleto publicitario impreso</a></li>
+            </ul>
+        </section>
+
+        <section class="seccion-usuario">
+            <h3 class="seccion-titulo">Servicios adicionales</h3>
+            <ul class="lista-opciones">
+                <li class="opcion-item"><a href="../index.html" class="link-opcion">Salir / Cerrar sesión</a></li>
+            </ul>
+        </section>
+        <script src="../js/registrado.js"></script>
+    </main>
+        <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+        <footer class="main-footer"></footer>
+
+</body>
+</html>

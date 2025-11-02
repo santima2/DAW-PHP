@@ -1,0 +1,209 @@
+@import url(variablesImprimir.css);
+
+/* ============================================
+   CSS PARA IMPRESIÓN - RESULTADOS DE BÚSQUEDA
+   ============================================ */
+
+/* Configuración de página */
+@page {
+    margin: 2cm;
+    size: A4 portrait;
+}
+
+/* Reset de colores - Todo negro sobre blanco */
+* {
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Ocultar elementos innecesarios */
+.main-header,
+header.main-header,
+.main-nav,
+nav,
+.login-form,
+.main-footer,
+footer,
+.logo-link,
+.logo-img,
+input[type="text"],
+input[type="password"],
+button,
+.btn-login,
+.btn-register {
+    display: none !important;
+}
+
+/* Layout principal */
+.resultado-main {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header de resultados */
+.resultado-header {
+    text-align: center;
+    margin-bottom: 1cm;
+    page-break-after: avoid;
+}
+
+.resultado-header h1 {
+    font-size: 18pt;
+    font-weight: bold;
+    margin: 0 0 0.3cm 0;
+    padding-bottom: 0.3cm;
+    border-bottom: 2pt solid #000 !important;
+}
+
+.resultado-count {
+    font-size: 12pt;
+    margin-top: 0.3cm;
+    font-style: italic;
+}
+
+/* Sección de resultados */
+.resultados-section {
+    display: block;
+}
+
+/* Cards de resultados */
+.resultado-card {
+    page-break-inside: avoid;
+    border: 1pt solid #000 !important;
+    padding: 0.5cm;
+    margin-bottom: 0.6cm;
+    background: #fff !important;
+    display: block;
+}
+
+.resultado-card:hover {
+    transform: none !important;
+}
+
+/* Reorganizar layout para impresión */
+.resultado-card {
+    display: block !important;
+}
+
+/* Imagen del resultado */
+.resultado-imagen {
+    display: block;
+    float: left;
+    width: 6cm;
+    margin-right: 0.5cm;
+    margin-bottom: 0.3cm;
+}
+
+.resultado-imagen img {
+    width: 100%;
+    height: auto;
+    max-height: 5cm;
+    object-fit: cover;
+    border: 1pt solid #000;
+}
+
+/* Título del resultado */
+.resultado-card > header h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    margin: 0 0 0.3cm 0;
+    color: #000 !important;
+    page-break-after: avoid;
+}
+
+.resultado-card > header h2 a {
+    color: #000 !important;
+    text-decoration: underline;
+}
+
+/* Mostrar URL del enlace */
+.resultado-card > header h2 a[href]::after {
+    content: " [" attr(href) "]";
+    font-size: 9pt;
+    font-style: italic;
+    font-weight: normal;
+}
+
+/* Información del resultado */
+.resultado-info {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.1cm 0.3cm;
+    margin: 0.3cm 0;
+    font-size: 11pt;
+}
+
+.resultado-info dt {
+    font-weight: bold;
+    color: #000 !important;
+}
+
+.resultado-info dd {
+    margin: 0;
+    color: #000 !important;
+}
+
+.resultado-precio {
+    font-weight: bold !important;
+    font-size: 12pt !important;
+}
+
+/* Descripción */
+.resultado-descripcion {
+    clear: both;
+    font-size: 11pt;
+    margin-top: 0.3cm;
+    padding-top: 0.3cm;
+    border-top: 1pt solid #000 !important;
+    color: #000 !important;
+}
+
+/* Evitar huérfanas y viudas */
+p, dd, dt {
+    widows: 3;
+    orphans: 3;
+}
+
+h1, h2 {
+    page-break-after: avoid;
+    widows: 3;
+    orphans: 3;
+}
+
+/* Ocultar enlaces de imagen decorativos */
+.resultado-imagen a {
+    text-decoration: none;
+}
+
+/* Información del documento al final */
+.resultado-main::after {
+    content: "Resultados de búsqueda - Impreso desde: PI Pisos & Inmuebles";
+    display: block;
+    font-size: 9pt;
+    text-align: center;
+    margin-top: 1cm;
+    padding-top: 0.3cm;
+    border-top: 1pt solid #000;
+    font-style: italic;
+    clear: both;
+}
+
+/* Limpiar floats */
+.resultado-card::after {
+    content: "";
+    display: table;
+    clear: both;
+}

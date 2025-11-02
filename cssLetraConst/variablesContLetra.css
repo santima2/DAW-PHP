@@ -1,0 +1,94 @@
+:root {
+    /* Colores principales - Alto contraste sobre blanco */
+    --color-primary: #008744;           
+    --color-primary-dark: #006633;     
+    --color-primary-light: #00a854;    
+    
+    /* Colores de fondo - Blanco puro */
+    --color-bg-card: #ffffff;           
+    --color-bg-light: #ffffff;          
+    --color-bg-dark: #000000;           
+    --color-bg-main: #ffffff;           
+    --color-bg-elevated: #ffffff;       
+    --color-bg-input: #ffffff;          
+    --color-bg-hover: #f0f0f0;          
+    
+    /* Colores de texto - Negro sobre blanco */
+    --color-text-main: #000000;         
+    --color-text-secondary: #1a1a1a;   
+    --color-text-muted: #404040;       
+    --color-text-light: #ffffff;       
+    
+    /* Colores de estado - Máximo contraste sobre blanco */
+    --color-success: #007a3d;           
+    --color-danger: #cc0000;            
+    --color-warning: #cc8800;           
+    --color-info: #0066cc;            
+    
+    /* Colores de UI - Bordes muy visibles */
+    --color-border: #000000;            
+    --color-border-light: #333333;      
+    --color-border-input: #000000;      
+    --color-border-focus: #008744;      
+    
+    /* Sombras - Reemplazadas por bordes */
+    --color-shadow: transparent;        
+    --color-shadow-strong: transparent; 
+    --color-overlay: rgba(0, 0, 0, 0.95); 
+    
+    /* Tipografía - Fuentes accesibles */
+    --font-main: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-secondary: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    
+    /* Tamaños de fuente - AUMENTADOS 50% para mejor legibilidad */
+    --font-size-base: 1.5rem;        /* Era 1rem - ahora 24px */
+    --font-size-small: 1.3125rem;    /* Era 0.875rem - ahora 21px */
+    --font-size-large: 1.875rem;     /* Era 1.25rem - ahora 30px */
+    --font-size-button: 1.5rem;      /* Era 1rem - ahora 24px */
+    
+    /* Espaciado - Aumentado para mejor separación visual */
+    --spacing-xs: 0.625rem;             
+    --spacing-sm: 1.125rem;             
+    --spacing-md: 1.75rem;              
+    --spacing-lg: 2.5rem;               
+    --spacing-xl: 3.5rem;              
+    
+    /* Bordes - Más gruesos y visibles */
+    --border-radius: 4px;               
+    --border-radius-sm: 2px;            
+    --border-radius-lg: 6px;            
+    
+    /* Sin sombras - Solo bordes sólidos para alto contraste */
+    --shadow-sm: 0 0 0 2px var(--color-border);
+    --shadow-md: 0 0 0 2px var(--color-border);
+    --shadow-lg: 0 0 0 3px var(--color-border);
+    
+    /* Transiciones - Más rápidas */
+    --transition-fast: 0.1s ease;
+    --transition-normal: 0.2s ease;
+    --transition-slow: 0.3s ease;
+    
+    /* Breakpoints - Sin cambios */
+    --breakpoint-mobile: 480px;
+    --breakpoint-tablet: 768px;
+    --breakpoint-desktop: 1024px;
+    --breakpoint-wide: 1200px;
+    
+    /* Z-index - Sin cambios */
+    --z-dropdown: 1000;
+    --z-sticky: 1020;
+    --z-fixed: 1030;
+    --z-modal-backdrop: 1040;
+    --z-modal: 1050;
+    --z-popover: 1060;
+    --z-tooltip: 1070;
+    
+    /* Efectos especiales alto contraste */
+    --glow-primary: 0 0 0 3px rgba(0, 135, 68, 0.5);
+    --glow-strong: 0 0 0 4px rgba(0, 135, 68, 0.8);
+    
+    /* Sin gradientes - Solo colores sólidos */
+    --gradient-primary: #008744;
+    --gradient-card: #ffffff;
+    --gradient-overlay: rgba(0,0,0,0.95);
+}

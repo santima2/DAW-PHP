@@ -1,0 +1,181 @@
+@import url(variablesLetra.css);
+
+
+/* ============================================
+   RESET Y GLOBALES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text-main);
+    line-height: 1.6;
+    background: var(--color-bg-light);
+    min-height: 100vh;
+    font-size: var(--font-size-base);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+.registro-main {
+    max-width: 900px; /* Era 700px - Aumentado para acomodar letra grande */
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-sm);
+}
+
+/* ============================================
+   FORMULARIO DE REGISTRO
+   ============================================ */
+.registro-form {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.registro-titulo {
+    font-size: 3rem; /* Era 2rem - Aumentado 50% */
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--color-primary);
+    color: var(--color-text-main);
+}
+
+/* ============================================
+   FIELDSETS (SECCIONES DEL FORMULARIO)
+   ============================================ */
+.form-section {
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-md); /* Era var(--spacing-lg) - Reducido para que quepa mejor */
+    margin-bottom: var(--spacing-lg);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+}
+
+.form-section legend {
+    font-weight: 600;
+    font-size: 1.65rem; /* Era 1.1rem - Aumentado 50% */
+    padding: 0 var(--spacing-xs);
+    color: var(--color-text-main);
+}
+
+.form-section-full {
+    grid-template-columns: 1fr;
+}
+
+/* ============================================
+   LABELS E INPUTS
+   ============================================ */
+.form-section label {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    font-weight: 600;
+    color: var(--color-text-main);
+    font-size: var(--font-size-base);
+}
+
+.form-section input,
+.form-section select {
+    padding: 1.125rem; /* Era 0.75rem - Aumentado 50% */
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font: 1.5rem var(--font-main); /* Era 1rem - Aumentado 50% */
+    color: #000;
+    background: white;
+    transition: all 0.3s;
+}
+
+.form-section input:focus,
+.form-section select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.form-section input:hover,
+.form-section select:hover {
+    border-color: var(--color-primary);
+}
+
+.form-section select {
+    cursor: pointer;
+}
+
+.form-section input[type="file"] {
+    border-style: dashed;
+    cursor: pointer;
+    padding: 1.5rem; /* Era 1rem - Aumentado 50% */
+}
+
+.form-section input[type="file"]::file-selector-button {
+    background: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem; /* Era 0.5rem 1rem - Aumentado 50% */
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    font-family: var(--font-main);
+    font-weight: 600;
+    font-size: 1.5rem; /* Era 1rem (implícito) - Aumentado 50% */
+    transition: background 0.3s;
+    margin-right: 1rem;
+}
+
+.form-section input[type="file"]::file-selector-button:hover {
+    background: var(--color-primary-dark);
+}
+
+/* ============================================
+   BOTÓN DE REGISTRO
+   ============================================ */
+.btn-registro {
+    width: 100%;
+    background: var(--color-primary);
+    color: white;
+    padding: 1.5rem; /* Era 1rem - Aumentado 50% */
+    border: none;
+    border-radius: var(--border-radius);
+    font: 600 1.65rem var(--font-main); /* Era 1.1rem - Aumentado 50% */
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: var(--spacing-md);
+}
+
+.btn-registro:hover {
+    background: var(--color-primary-dark);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.btn-registro:active {
+    transform: translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .form-section {
+        grid-template-columns: 1fr;
+    }
+}

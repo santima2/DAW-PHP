@@ -1,0 +1,279 @@
+@import url(variablesImprimir.css);
+
+/* ============================================
+   CSS PARA IMPRESIÓN - SOLICITUD DE FOLLETO
+   ============================================ */
+
+/* Configuración de página */
+@page {
+    margin: 2cm;
+    size: A4 portrait;
+}
+
+/* Reset de colores - Todo negro sobre blanco */
+* {
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 11pt;
+    line-height: 1.4;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Ocultar elementos innecesarios para impresión */
+.main-header,
+header.main-header,
+.main-nav,
+nav,
+.login-form,
+.main-footer,
+footer,
+.logo-link,
+.logo-img,
+.logo-area,
+.header-container,
+.btn-login,
+.btn-register,
+.btn-reset,
+input[type="password"],
+button.btn-login,
+button.btn-register {
+    display: none !important;
+}
+
+/* Layout principal */
+.folleto-main {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Título del documento */
+.folleto-main::before {
+    content: "Solicitud de Folleto - PI Pisos & Inmuebles";
+    display: block;
+    font-size: 18pt;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 0.8cm;
+    padding-bottom: 0.3cm;
+    border-bottom: 2pt solid #000 !important;
+    page-break-after: avoid;
+}
+
+/* Tabla de precios */
+.tabla-precios {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0.8cm;
+    page-break-inside: avoid;
+    font-size: 10pt;
+}
+
+.tabla-precios thead {
+    background: #f0f0f0 !important;
+    font-weight: bold;
+}
+
+.tabla-precios th,
+.tabla-precios td {
+    border: 1pt solid #000 !important;
+    padding: 0.3cm;
+    text-align: left;
+}
+
+.tabla-precios th {
+    font-weight: bold;
+    background: #e8e8e8 !important;
+}
+
+.tabla-precios tbody tr:nth-child(even) {
+    background: #f8f8f8 !important;
+}
+
+/* Coste de envío */
+.coste-envio {
+    font-size: 12pt;
+    font-weight: bold;
+    margin: 0.5cm 0;
+    text-align: center;
+    padding: 0.3cm;
+    border: 1pt solid #000 !important;
+    background: #f0f0f0 !important;
+    page-break-after: avoid;
+}
+
+/* Formulario */
+.formulario-folleto {
+    display: block;
+}
+
+/* Fieldsets */
+.form-fieldset {
+    border: 1pt solid #000 !important;
+    padding: 0.5cm;
+    margin-bottom: 0.6cm;
+    page-break-inside: avoid;
+    background: #fff !important;
+}
+
+.fieldset-titulo {
+    font-size: 13pt;
+    font-weight: bold;
+    margin: 0 0 0.4cm 0;
+    padding-bottom: 0.2cm;
+    border-bottom: 1pt solid #000 !important;
+    page-break-after: avoid;
+}
+
+/* Labels e inputs */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 0.3cm;
+    margin-bottom: 0.1cm;
+    font-size: 10pt;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="color"],
+input[type="range"],
+select,
+textarea {
+    display: inline-block;
+    width: auto;
+    min-width: 6cm;
+    border: none;
+    border-bottom: 1pt solid #000 !important;
+    padding: 0.1cm 0.2cm;
+    margin-bottom: 0.2cm;
+    background: #fff !important;
+    font-size: 10pt;
+}
+
+/* Mostrar valores de inputs de color */
+input[type="color"]::after {
+    content: " (Color: " attr(value) ")";
+    font-size: 9pt;
+}
+
+/* Input range con valor */
+input[type="range"] {
+    width: 4cm;
+}
+
+/* Select */
+select {
+    min-width: 8cm;
+}
+
+/* Checkboxes */
+input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 0.2cm;
+    -webkit-appearance: checkbox;
+    appearance: checkbox;
+}
+
+label:has(input[type="checkbox"]) {
+    display: inline-block;
+    font-weight: normal;
+    margin-top: 0.2cm;
+    margin-bottom: 0.2cm;
+}
+
+/* Mostrar estado de checkboxes */
+input[type="checkbox"]:checked::after {
+    content: " ✓";
+    font-weight: bold;
+}
+
+/* Textarea */
+.textarea-container {
+    margin: 0.5cm 0;
+    page-break-inside: avoid;
+}
+
+.textarea-container label {
+    font-weight: bold;
+    margin-bottom: 0.2cm;
+}
+
+.textarea-adicional {
+    width: 100%;
+    min-height: 3cm;
+    border: 1pt solid #000 !important;
+    padding: 0.3cm;
+    font-size: 10pt;
+    font-family: inherit;
+    background: #fff !important;
+}
+
+/* Ocultar botones de acción */
+.form-acciones {
+    display: none !important;
+}
+
+/* Instrucciones al final del formulario */
+.formulario-folleto::after {
+    content: "Una vez completado, presente este formulario en nuestras oficinas o envíelo por correo electrónico.";
+    display: block;
+    font-size: 10pt;
+    font-style: italic;
+    text-align: center;
+    margin-top: 0.8cm;
+    padding-top: 0.3cm;
+    border-top: 1pt solid #000 !important;
+}
+
+/* Información del documento al final */
+.folleto-main::after {
+    content: "Formulario de Solicitud de Folleto - Impreso desde: PI Pisos & Inmuebles";
+    display: block;
+    font-size: 9pt;
+    text-align: center;
+    margin-top: 1cm;
+    padding-top: 0.3cm;
+    border-top: 1pt solid #000;
+    font-style: italic;
+}
+
+/* Evitar huérfanas y viudas */
+p, label, dd, dt {
+    widows: 2;
+    orphans: 2;
+}
+
+h2, .fieldset-titulo {
+    page-break-after: avoid;
+    widows: 3;
+    orphans: 3;
+}
+
+/* Asegurar que los fieldsets no se dividan */
+.form-fieldset {
+    page-break-inside: avoid;
+}
+
+/* Si el formulario es muy largo, permitir cortes estratégicos */
+@media print {
+    .tabla-precios {
+        page-break-before: auto;
+        page-break-after: auto;
+    }
+    
+    .form-fieldset:first-of-type {
+        page-break-before: avoid;
+    }
+}

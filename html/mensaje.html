@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviar Mensaje - Sitio de Anuncios</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" type="text/css" href="../css/mensaje.css" title="Estilo principal">
+    <link rel="alternate stylesheet" type="text/css" href="../cssalt/mensajeOsc.css" title="Estilo oscuro">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/mensajeCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/mensajeLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+    <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/mensajeContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+<body class="logged-in">
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="../index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                    <h1>Anuncios</h1>
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="indexVerificado.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                    <li><a href="misMensajes.html">💬 Mensajes</a></li>
+                    <li class="user-menu"><a href="usuarioRegistrado.html">👤 Mi Cuenta</a></li>
+                    <li><a href="../index.html">🚪 Cerrar Sesión</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="indexVerificado.html" method="get" class="login-form">
+                <!-- se quita el atributo type para que la validación la haga JS -->
+                <input id="usuario" name="usuario" placeholder="Usuario">
+                <input id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+                <a href="registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+    <main id="main-content" class="mensaje-main">
+        <article class="mensaje-formulario">
+            <header>
+                <h1>Enviar mensaje al vendedor</h1>
+                <p>Ponte en contacto directamente con el anunciante</p>
+            </header>
+
+            <form id="mensajeForm" novalidate>
+                <label for="tipoMensaje">
+                    Tipo de mensaje
+                    <select id="tipoMensaje" name="tipoMensaje" required>
+                        <option value="">-- Selecciona un tipo --</option>
+                        <option value="masInf">Más información</option>
+                        <option value="solicitarCit">Solicitar una cita</option>
+                        <option value="comunicarOf">Comunicar una oferta</option>
+                    </select>
+                </label>
+
+                <label for="textoMensaje">
+                    Mensaje
+                    <textarea id="textoMensaje" name="mensaje" rows="8" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                    <small>Máximo 500 caracteres</small>
+                </label>
+
+                <menu class="mensaje-acciones">
+                    <li><button type="submit" id="btnEnviar" class="btn btn-enviar">Enviar mensaje</button></li>
+                    <li><a href="anuncio.html" class="btn btn-cancelar">Cancelar</a></li>
+                </menu>
+            </form>
+        </article>
+    <script src="../js/mensaje.js"></script>
+    <script src="../js/registrado.js"></script>
+    </main>
+        <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2024 Sitio de Anuncios. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>

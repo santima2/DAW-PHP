@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link rel="stylesheet" type="text/css" href="../css/solicitarFolleto.css" title="Estilo principal">
+    <link rel="stylesheet" type="text/css" href="../css/styles.css">
+    <link rel="alternate stylesheet" type ="text/css" href="../cssalt/solicitarFolletoOsc.css" title="Estilo oscuro">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/solicitarFolletoCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/solicitarFolletoLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+    <link rel="stylesheet" type="text/css" href="../cssImprimir/folletoIprimir.css" media="print">
+    <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/solicitarFolletoContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+<body class="logged-in">
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="../index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="indexVerificado.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                    <li><a href="misMensajes.html">💬 Mensajes</a></li>
+                    <li class="user-menu"><a href="usuarioRegistrado.html">👤 Mi Cuenta</a></li>
+                    <li><a href="../index.html">🚪 Cerrar Sesión</a></li>
+                </ul>
+            </nav>
+
+            <form action="indexVerificado.html" method="get" class="login-form">
+                <input type="text" id="nombre" name="nombre" placeholder="Usuario" required>
+                <input type="password" id="contra" name="contra" placeholder="Contraseña" required>
+                <button type="submit" class="btn-login">Login</button>
+                <a href="registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+    <main class="folleto-main">
+        <div class="tabla-container">
+             <table class="tabla-precios">
+            <thead>
+                <tr>
+                    <th scope="col">Concepto</th>
+                    <th scope="col">Tarifa</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Coste de procesamiento y envío</td>
+                    <td>10€</td>
+                </tr>
+                <tr>
+                    <td> < 5 paginas </td>
+                    <td> 2€ por pág.</td>
+                </tr>
+                <tr>
+                    <td> entre 5 y 10 páginas</td>
+                    <td> 1.8€ por pág.</td>
+                </tr>
+                <tr>
+                    <td> > 10 páginas</td>
+                    <td> 1.6€ por pág.</td>
+                </tr>
+
+                <tr>
+                    <td>Blanco y negro</td>
+                    <td>0€</td>
+                </tr>
+
+                <tr>
+                    <td>Color</td>
+                    <td>0.5€ por foto</td>
+                </tr>
+
+                <tr>
+                    <td> Resolucion <= 300 dpi </td>
+                    <td> 0€ por foto</td>
+                </tr>
+
+                <tr>
+                    <td> Resolucion > 300 dpi </td>
+                    <td> 0.2€ por foto</td>
+                </tr>
+            </tbody>
+        </table>
+            <div id="tabla-precios-container" class="tabla-precios"></div>
+        </div>
+
+        <h2 class="coste-envio">Coste de envío fijo: 5€</h2>
+
+        <form action="respuestasolicitarFolleto.html" method="get" class="formulario-folleto">
+            <fieldset class="form-fieldset">
+                <p class="fieldset-titulo">Datos Personal</p>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="text" id="correo" required>
+
+                <label for="telefono">Telefono: </label>
+                <input type="text" id="telefono" required>
+            </fieldset>
+
+            <fieldset class="form-fieldset">
+                <p class="fieldset-titulo">Dirección</p>
+                
+                <label for="calle">Calle:</label>
+                <input type="text" id="calle" required>
+
+                <label for="numero">Numero:</label>
+                <input type="number" id="numero" required>
+
+                <label for="piso">Piso:</label>
+                <input type="text" id="piso" required>
+
+                <label for="CP">Codigo Postal:</label>
+                <input type="text" id="CP" required>
+
+                <label for="localidad">Localidad:</label>
+                <input type="text" id="localidad" required>
+
+                <label for="provincia">Provincia:</label>
+                <input type="text" id="Provincia" required>
+
+                <label for="pais">Pais:</label>
+                <input type="text" id="pais" required>
+            </fieldset>
+
+            <div class="textarea-container">
+                <label for="textoad">TextoAdicional (4000 caracteres máximo)</label>
+                <textarea class="textarea-adicional" id="textoad" maxlength="4000"></textarea>
+            </div>
+
+            <fieldset class="form-fieldset">
+                <p class="fieldset-titulo">Especificaciones folleto</p>
+
+                <label for="colorPor">ColorPortada </label>
+                <input type="color" id="colorPortada" value="#000000">
+
+                <label for="numeroCopias">Número copias</label>
+                <input type="number" id="numeroCopias" min="1" max="99">
+
+                <label for="resolucion">Resolucion de fotos (150-900 DPI)</label>
+                <input type="range" id="resolucion" min="150" max="900" step="150" value="150">
+
+                <label for="anuncioFolleto">Seleccion folleto</label>
+                <select id="anuncioFolleto" name="anunciof" required>
+                    <option value=""></option>
+                    <option value="anuncio1">Piso usuario 1</option>
+                    <option value="anuncio2">Piso usuario 2</option>
+                </select>
+
+                <label for="fechallegada">Fecha de llegada</label>
+                <input type="date" id="fechallegada">
+
+                <label>
+                    <input type="checkbox" name="impColor" checked>
+                    Impresion a color
+                </label>
+
+                
+                <label>
+                    <input type="checkbox" name="impPrecio" checked>
+                    Imprimir con precio
+                </label>
+            </fieldset>
+            
+            <div class="form-acciones">
+                <button type="submit" class="btn-solicitar">Solicitar Folleto</button>
+                <button type="reset" class="btn-reset">Borrar formulario</button>
+            </div>
+        </form>
+    </main>
+        
+        <footer class="main-footer"></footer>
+        <script src="../js/precioFolleto.js"></script>
+</body>
+</html>

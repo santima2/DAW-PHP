@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Búsqueda de Propiedades</title>
+    <link rel="stylesheet" type="text/css" href="../css/styles.css">
+    <link rel="stylesheet" type="text/css" href="../css/busqueda.css" title ="Estilo principal">
+    <link rel="alternate stylesheet" type="text/css" href="../cssalt/busquedaOsc.css" title="Estilo oscuro">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/busquedaCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/busquedaLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+    <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/busquedaContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="../index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="../html/indexVerificado.html" method="get" class="login-form">
+                <input type="text" id="usuario" name="usuario" placeholder="Usuario">
+                <input type="password" id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+                <a href="html/registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+    <main class="busqueda-main">
+        <h1 class="busqueda-titulo">Buscar Propiedades</h1>
+        
+        <form class="busqueda-form" action="resultado.html">
+            <fieldset class="form-section">
+                <legend>Tipo de propiedad</legend>
+                
+                <label for="alquiler">
+                    Tipo de anuncio
+                    <select name="alquileroventa" id="alquiler">
+                        <option value="alquiler">Alquiler</option>
+                        <option value="venta">Venta</option>
+                    </select>
+                </label>
+
+                <label for="tipo">
+                    Tipo de vivienda
+                    <select name="vivienda" id="tipo">
+                        <option value="obranueva">Obra nueva</option>
+                        <option value="viviendaopcion">Vivienda</option>
+                        <option value="oficina">Oficina</option>
+                        <option value="local">Local</option>
+                        <option value="garaje">Garaje</option>
+                    </select>
+                </label>
+            </fieldset>
+
+            <fieldset class="form-section">
+                <legend>Ubicación</legend>
+                
+                <label for="ciudad">
+                    Ciudad
+                    <input type="text" id="ciudad" name="ciudad" placeholder="Ej: Barcelona">
+                </label>
+
+                <label for="pais">
+                    País
+                    <input type="text" id="pais" name="pais" placeholder="Ej: España">
+                </label>
+            </fieldset>
+
+            <fieldset class="form-section">
+                <legend>Filtros adicionales</legend>
+                
+                <label for="precio">
+                    Precio máximo
+                    <input type="number" id="precio" name="precio" placeholder="Precio máximo">
+                </label>
+
+                <label for="fecha">
+                    Fecha
+                    <input type="date" id="fecha" name="fecha">
+                </label>
+            </fieldset>
+
+            <menu class="busqueda-acciones">
+                <li><button type="submit" class="btn-buscar">Buscar</button></li>
+                <li><button type="reset" class="btn-limpiar">Limpiar</button></li>
+            </menu>
+        </form>
+        <script src="../js/registrado.js"></script>
+        <script src="../js/buscar.js"></script>
+
+    </main>
+        <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+    <!-- Modal búsqueda -->
+    <div id="busquedaModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Resultado de búsqueda</h2>
+                <span class="close-busqueda">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="busqueda-message"></p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn-busqueda">Aceptar</button>
+            </div>
+        </div>
+    </div>
+    <footer class="main-footer"></footer>
+</body>
+</html>

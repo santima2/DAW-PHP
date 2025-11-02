@@ -1,0 +1,84 @@
+:root {
+    /* Colores principales - Mantienen identidad */
+    --color-primary: #2ecc71;
+    --color-primary-dark: #27ae60;
+    --color-primary-light: #52d97e;
+    
+    /* Colores de fondo - Tema oscuro */
+    --color-bg-card: #1a1a1a;
+    --color-bg-light: #242424;
+    --color-bg-dark: #000000;
+    --color-bg-main: #0f0f0f;
+    --color-bg-elevated: #2d2d2d;
+    --color-bg-input: #1e1e1e;
+    
+    
+    /* Colores de texto - Invertidos para oscuro */
+    --color-text-main: #e8e8e8;
+    --color-text-secondary: #a0a0a0;
+    --color-text-muted: #6b6b6b;
+    --color-text-light: #ffffff;
+    
+    /* Colores de estado - Ajustados para mejor contraste */
+    --color-success: #2ecc71;
+    --color-danger: #e74c3c;
+    --color-warning: #f39c12;
+    --color-info: #3498db;
+    
+    /* Colores de UI - Adaptados a tema oscuro */
+    --color-border: #333333;
+    --color-border-light: #404040;
+    --color-border-input: #3a3a3a;
+    --color-shadow: rgba(0, 0, 0, 0.5);
+    --color-shadow-strong: rgba(0, 0, 0, 0.7);
+    --color-overlay: rgba(0, 0, 0, 0.8);
+    
+    /* Tipografía - Sin cambios */
+    --font-main: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-secondary: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    
+    /* Espaciado - Sin cambios */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+    
+    /* Bordes y sombras */
+    --border-radius: 8px;
+    --border-radius-sm: 4px;
+    --border-radius-lg: 12px;
+    
+    --shadow-sm: 0 2px 4px var(--color-shadow);
+    --shadow-md: 0 4px 8px var(--color-shadow);
+    --shadow-lg: 0 8px 16px var(--color-shadow);
+    
+    /* Transiciones - Sin cambios */
+    --transition-fast: 0.15s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+    
+    /* Breakpoints - Sin cambios */
+    --breakpoint-mobile: 480px;
+    --breakpoint-tablet: 768px;
+    --breakpoint-desktop: 1024px;
+    --breakpoint-wide: 1200px;
+    
+    /* Z-index - Sin cambios */
+    --z-dropdown: 1000;
+    --z-sticky: 1020;
+    --z-fixed: 1030;
+    --z-modal-backdrop: 1040;
+    --z-modal: 1050;
+    --z-popover: 1060;
+    --z-tooltip: 1070;
+    
+    /* Efectos especiales modo oscuro */
+    --glow-primary: 0 0 10px rgba(46, 204, 113, 0.3);
+    --glow-strong: 0 0 20px rgba(46, 204, 113, 0.5);
+    
+    /* Gradientes */
+    --gradient-primary: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    --gradient-card: linear-gradient(145deg, #1a1a1a 0%, #242424 100%);
+    --gradient-overlay: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.8) 100%);
+}

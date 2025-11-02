@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensaje Enviado</title>
+    <link rel="stylesheet" type="text/css" href="../css/respuestaMensaje.css" title="Estilo principal">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="alternate stylesheet" type="text/css" href="../cssalt/respuestaMensajeOsc.css" title="Estilo oscuro">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/respuestaMensajeCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/respuestaMensajeLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+    <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/respuestaMensajeContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+<body>
+    <body class="logged-in">
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="../index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="indexVerificado.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                    <li><a href="misMensajes.html">💬 Mensajes</a></li>
+                    <li class="user-menu"><a href="usuarioRegistrado.html">👤 Mi Cuenta</a></li>
+                    <li><a href="../index.html">🚪 Cerrar Sesión</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="../html/indexVerificado.html" method="get" class="login-form">
+                <input id="usuario" name="usuario" placeholder="Usuario">
+                <input id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+                <a href="html/registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+    
+    <main>
+        <h1>Mensaje Enviado Correctamente</h1>
+        
+        <p>Tu mensaje ha sido almacenado en la base de datos y será enviado al vendedor.</p>
+        
+        <h2>Resumen del mensaje enviado:</h2>
+        
+        <p><strong>Tipo de mensaje:</strong> Más información</p>
+        
+        <p><strong>Texto del mensaje:</strong></p>
+        <p>Estoy interesado en este piso. ¿Podría proporcionarme más detalles sobre el estado de la vivienda, las características de la zona y la posibilidad de realizar una visita?</p>
+        
+        <p><strong>Fecha de envío:</strong> 03/10/2025</p>
+        
+        <p><strong>Destinatario:</strong> Vendedor - Piso 1</p>
+        
+        
+        <script src="../js/registrado.js"></script>
+
+    </main>
+        <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+        <footer class="main-footer"></footer>
+
+</body>
+</html>

@@ -1,0 +1,252 @@
+@import url(variablesCont.css);
+
+
+/* ============================================
+   RESET Y GLOBALES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text-main);
+    line-height: 1.6;
+    background: var(--color-bg-light);
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+.folleto-main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-sm);
+}
+
+/* ============================================
+   TABLA DE PRECIOS
+   ============================================ */
+.tabla-precios {
+    width: 100%;
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-md);
+    margin-bottom: var(--spacing-lg);
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+}
+
+.tabla-precios thead {
+    background: var(--color-primary);
+    color: white;
+}
+
+.tabla-precios th {
+    padding: var(--spacing-md);
+    text-align: left;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.tabla-precios tbody tr {
+    border-bottom: 1px solid var(--color-border);
+    transition: all 0.3s;
+}
+
+.tabla-precios tbody tr:last-child {
+    border-bottom: none;
+}
+
+.tabla-precios tbody tr:hover {
+    background: var(--color-bg-light);
+}
+
+.tabla-precios td {
+    padding: var(--spacing-md);
+    color: var(--color-text-secondary);
+    font-size: 0.95rem;
+}
+
+/* ============================================
+   COSTE ENVÍO
+   ============================================ */
+.coste-envio {
+    background: var(--color-bg-card);
+    border: 2px solid var(--color-primary);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-md);
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+/* ============================================
+   FORMULARIO
+   ============================================ */
+.formulario-folleto {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.form-fieldset {
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-lg);
+}
+
+.fieldset-titulo {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+    margin-bottom: var(--spacing-md);
+}
+
+.form-fieldset label {
+    display: block;
+    font-weight: 500;
+    color: var(--color-text-main);
+    margin-top: var(--spacing-sm);
+    margin-bottom: var(--spacing-xs);
+    font-size: 0.95rem;
+}
+
+.form-fieldset input[type="text"],
+.form-fieldset input[type="number"],
+.form-fieldset input[type="date"],
+.form-fieldset input[type="color"],
+.form-fieldset input[type="range"],
+.form-fieldset select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font: 1rem var(--font-main);
+    color: #000;
+    background: white;
+    transition: all 0.3s;
+    margin-bottom: var(--spacing-sm);
+}
+
+.form-fieldset input:focus,
+.form-fieldset select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.form-fieldset input[type="checkbox"] {
+    width: auto;
+    margin-right: var(--spacing-xs);
+}
+
+.form-fieldset input[type="color"] {
+    height: 50px;
+    cursor: pointer;
+}
+
+.form-fieldset input[type="range"] {
+    padding: 0;
+}
+
+/* ============================================
+   TEXTAREA
+   ============================================ */
+.textarea-container {
+    margin-bottom: var(--spacing-lg);
+}
+
+.textarea-container label {
+    display: block;
+    font-weight: 500;
+    color: var(--color-text-main);
+    margin-bottom: var(--spacing-xs);
+}
+
+.textarea-adicional {
+    width: 100%;
+    min-height: 120px;
+    padding: 0.75rem;
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font: 1rem var(--font-main);
+    color: #000;
+    resize: vertical;
+    transition: all 0.3s;
+}
+
+.textarea-adicional:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+/* ============================================
+   BOTONES
+   ============================================ */
+.form-acciones {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    margin-top: var(--spacing-lg);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+}
+
+.btn-solicitar,
+.btn-reset {
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: var(--border-radius);
+    font: 600 1.1rem var(--font-main);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-solicitar {
+    background: var(--color-primary);
+    color: white;
+}
+
+.btn-solicitar:hover {
+    background: var(--color-primary-dark);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.btn-solicitar:active {
+    transform: translateY(0);
+}
+
+.btn-reset {
+    background: transparent;
+    color: var(--color-text-secondary);
+    border: 2px solid var(--color-border);
+}
+
+.btn-reset:hover {
+    border-color: var(--color-text-secondary);
+    color: var(--color-text-main);
+    background: var(--color-bg-light);
+}

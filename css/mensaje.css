@@ -1,0 +1,194 @@
+@import url(variables.css);
+
+/* ============================================
+   RESET Y GLOBALES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text-main);
+    line-height: 1.6;
+    background: var(--color-bg-light);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================
+   ACCESIBILIDAD
+   ============================================ */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    background: var(--color-primary);
+    color: white;
+    padding: var(--spacing-sm);
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+.mensaje-main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-sm);
+}
+
+/* ============================================
+   CONTENEDOR DEL MENSAJE
+   ============================================ */
+.mensaje-container {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-md);
+}
+
+/* ============================================
+   HEADER DEL MENSAJE
+   ============================================ */
+.mensaje-header {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.mensaje-titulo {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-sm);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--color-primary);
+    color: var(--color-primary);
+}
+
+.mensaje-subtitulo {
+    color: var(--color-text-secondary);
+    font-size: 1.05rem;
+    margin-top: var(--spacing-sm);
+}
+
+/* ============================================
+   FORMULARIO DEL MENSAJE
+   ============================================ */
+.mensaje-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.form-group-mensaje {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.form-group-mensaje label {
+    font-weight: 600;
+    color: var(--color-text-main);
+    font-size: 1.05rem;
+}
+
+.form-group-mensaje select,
+.form-group-mensaje textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font: 1rem var(--font-main);
+    color: var(--color-text-main);
+    transition: all 0.3s;
+    background: white;
+}
+
+.form-group-mensaje select {
+    cursor: pointer;
+}
+
+.form-group-mensaje textarea {
+    resize: vertical;
+    min-height: 180px;
+    line-height: 1.6;
+}
+
+.form-group-mensaje select:hover,
+.form-group-mensaje textarea:hover {
+    border-color: var(--color-primary);
+}
+
+.form-group-mensaje select:focus,
+.form-group-mensaje textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.form-hint {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+/* ============================================
+   ACCIONES DEL MENSAJE
+   ============================================ */
+.mensaje-acciones {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    margin-top: var(--spacing-lg);
+}
+
+.btn-enviar {
+    background: var(--color-primary);
+    color: white;
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: var(--border-radius);
+    font: 600 1.1rem var(--font-main);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-enviar:hover {
+    background: var(--color-primary-dark);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.btn-enviar:active {
+    transform: translateY(0);
+}
+
+.btn-cancelar {
+    background: transparent;
+    color: var(--color-text-secondary);
+    padding: 1rem 3rem;
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font: 600 1.1rem var(--font-main);
+    cursor: pointer;
+    transition: all 0.3s;
+    display: inline-block;
+}
+
+.btn-cancelar:hover {
+    border-color: var(--color-text-secondary);
+    color: var(--color-text-main);
+}
+

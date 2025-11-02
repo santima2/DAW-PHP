@@ -1,0 +1,157 @@
+@import url(variablesCont.css);
+
+/* ============================================
+   RESET Y GLOBALES
+   ============================================ */
+/* ============================================
+   RESET Y GLOBALES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text-main);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-sm);
+}
+
+/* ============================================
+   ACCESIBILIDAD
+   ============================================ */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    background: var(--color-primary);
+    color: white;
+    padding: var(--spacing-sm);
+    z-index: 100;
+}
+.skip-link:focus { top: 0; }
+
+/* ============================================
+   BOTONES
+   ============================================ */
+.btn-search {
+    background: var(--color-primary);
+    color: white;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: var(--border-radius);
+    font: 600 1rem var(--font-main);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-search:hover {
+    background: var(--color-primary-dark);
+    box-shadow: 0 4px 8px var(--color-shadow);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   BÚSQUEDA
+   ============================================ */
+.busqueda {
+    margin-bottom: var(--spacing-xl);
+    display: flex;
+    gap: var(--spacing-sm);
+    justify-content: center;
+}
+
+#busquedaInput {
+    flex: 1;
+    max-width: 600px;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--color-primary);
+    border-radius: var(--border-radius);
+    font: 1rem var(--font-main);
+}
+#busquedaInput:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+/* ============================================
+   ANUNCIOS (INDEX)
+   ============================================ */
+.anuncios-index {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.anuncio {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-md);
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s;
+}
+
+.anuncio:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary);
+}
+
+.anuncio h2 {
+    font-size: 1.25rem;
+    margin-bottom: var(--spacing-sm);
+    transition: color 0.3s;
+}
+
+.anuncio-link:hover h2 { 
+    color: var(--color-primary); 
+}
+
+.anuncio-info {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-md);
+}
+
+.anuncio-info span { 
+    display: block; 
+}
+
+.anuncio-info .precio {
+    color: var(--color-primary);
+    font: 600 1rem var(--font-main);
+    margin-top: var(--spacing-xs);
+}
+
+.anuncio-img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    transition: transform 0.3s;
+}
+
+.anuncio-img:hover img { 
+    transform: scale(1.05); 
+}
+

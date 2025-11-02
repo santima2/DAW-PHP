@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis mensajes</title>
+    <link rel="stylesheet" type="text/css" href="../css/misMensajes.css" title="Estilo Principal">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="alternate stylesheet" type="text/css" href="../cssalt/misMensajesOsc.css" title ="Estilo oscuro">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/misMensajesCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/misMensajesLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+        <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/misMensajesContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+<body class="logged-in">
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="../index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="indexVerificado.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                    <li><a href="misMensajes.html">💬 Mensajes</a></li>
+                    <li class="user-menu"><a href="usuarioRegistrado.html">👤 Mi Cuenta</a></li>
+                    <li><a href="../index.html">🚪 Cerrar Sesión</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="../html/indexVerificado.html" method="get" class="login-form">
+                <input id="usuario" name="usuario" placeholder="Usuario">
+                <input id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+                <a href="html/registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+    <main class="mensajes-main">
+        <h2 class="mensajes-titulo">Mensajes recibidos</h2>
+        <table class="mensajes-tabla">
+            <thead class="mensajes-thead">
+                <tr>
+                    <th scope="col">Tipo</th>
+                    <th scope="col">Texto</th>
+                    <th scope="col">Fecha</th>
+                    <th scope="col">Usuario</th>
+                </tr>
+            </thead>
+            <tbody class="mensajes-tbody">
+                <tr>
+                    <td>Consulta</td>
+                    <td>¿Está disponible esta propiedad?</td>
+                    <td>10/10/2025</td>
+                    <td>usuario123</td>
+                </tr>
+                <tr>
+                    <td>Oferta</td>
+                    <td>Me interesa visitar el piso</td>
+                    <td>08/10/2025</td>
+                    <td>comprador456</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="mensajes-titulo">Mensajes Enviados</h2>
+        <table class="mensajes-tabla">
+            <thead class="mensajes-thead">
+                <tr>
+                    <th scope="col">Tipo</th>
+                    <th scope="col">Texto</th>
+                    <th scope="col">Fecha</th>
+                    <th scope="col">Usuario</th>
+                </tr>
+            </thead>
+            <tbody class="mensajes-tbody">
+                <tr>
+                    <td>Respuesta</td>
+                    <td>Sí, la propiedad está disponible</td>
+                    <td>10/10/2025</td>
+                    <td>vendedor789</td>
+                </tr>
+                <tr>
+                    <td>Consulta</td>
+                    <td>¿Cuál es el precio final?</td>
+                    <td>09/10/2025</td>
+                    <td>interesado321</td>
+                </tr>
+            </tbody>
+        </table>
+        <script src="../js/registrado.js"></script>
+
+    </main>
+        <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+    <footer class="main-footer"></footer>
+
+</body>
+</html>

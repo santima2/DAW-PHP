@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" type="text/css" href="../css/registro.css" title="Estilo principal">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssalt/registroOsc.css" title="Estilo oscuro">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/registroCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/registroLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssImprimir/resultadoImprimir.css" title="Imprimir">
+    <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/registroContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="../index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="../html/indexVerificado.html" method="get" class="login-form">
+                <input id="usuario" name="usuario" placeholder="Usuario">
+                <input id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+        </div>
+    </header>
+
+    <main class="registro-main">
+        <form class="registro-form">
+            <h1 class="registro-titulo">Crear cuenta</h1>
+            
+            <fieldset class="form-section">
+                <legend>Credenciales</legend>
+                
+                <label for="nomUsuario">
+                    Nombre de Usuario
+                    <input type="text" id="nomUsuario" name="nomUsuario" >
+                </label>
+
+                <label for="correoelectronico">
+                    Email
+                    <input type="text" id="correoelectronico" name="correoelectronico" >
+                </label>
+
+                <label for="contraseña">
+                    Contraseña
+                    <input type="password" id="contraseña" name="contraseña" >
+                </label>
+
+                <label for="contraseña2">
+                    Repetir contraseña
+                    <input type="password" id="contraseña2" name="contraseña2" >
+                </label>
+            </fieldset>
+
+            <fieldset class="form-section">
+                <legend>Información personal</legend>
+                
+                <label for="selectorgenero">
+                    Sexo
+                    <select name="genero" id="selectorgenero">
+                        <option value="otro">Otro</option>
+                        <option value="Hombre">Hombre</option>
+                        <option value="Mujer">Mujer</option>
+                    </select>
+                </label>
+
+                <label for="fechanac">
+                    Fecha de Nacimiento
+                    <input type="date" id="fechanac" name="fechanac" >
+                </label>
+            </fieldset>
+
+            <fieldset class="form-section">
+                <legend>Ubicación</legend>
+                
+                <label for="ciudad">
+                    Ciudad
+                    <input type="text" id="ciudad" name="ciudad" >
+                </label>
+
+                <label for="pais">
+                    País de residencia
+                    <input type="text" id="pais" name="pais" >
+                </label>
+            </fieldset>
+
+            <fieldset class="form-section form-section-full">
+                <legend>Foto de perfil</legend>
+                
+                <label for="fotoperfilusuario">
+                    Seleccionar imagen
+                    <input type="file" id="fotoperfilusuario" name="fotoperfilusuario" accept="image/*">
+                </label>
+            </fieldset>
+            
+            <button type="submit" id="boton_registro" class="btn-registro">Registrarse</button>
+        </form>
+        <script src="../js/registrado.js"></script>
+        <script src="../js/RegistrarUsuario.js"></script>
+    </main>
+        <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal registro -->
+    <div id="registroModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Validación de registro</h2>
+                <span class="close-registro">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="registro-message"></p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn-registro">Aceptar</button>
+            </div>
+        </div>
+    </div>
+    <footer class="main-footer"></footer>
+</body>
+</html>

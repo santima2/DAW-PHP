@@ -1,0 +1,194 @@
+@import url(variablesCont.css);
+
+/* ============================================
+   RESET Y GLOBALES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text-main);
+    line-height: 1.6;
+    background: var(--color-bg-light);
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+.busqueda-main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-sm);
+}
+
+/* ============================================
+   TÍTULO
+   ============================================ */
+.busqueda-titulo {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 3px solid var(--color-primary);
+    color: var(--color-text-main);
+}
+
+/* ============================================
+   FORMULARIO
+   ============================================ */
+.busqueda-form {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+/* ============================================
+   FIELDSETS (SECCIONES DEL FORMULARIO)
+   ============================================ */
+.form-section {
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+}
+
+.form-section legend {
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0 var(--spacing-xs);
+    color: var(--color-text-main);
+}
+
+/* ============================================
+   LABELS E INPUTS
+   ============================================ */
+.form-section label {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+    font-weight: 600;
+    color: #222;
+    font-size: 0.95rem;
+}
+
+.form-section input,
+.form-section select {
+    padding: 0.75rem;
+    border: 2px solid var(--color-border);
+    border-radius: var(--border-radius);
+    font: 1rem var(--font-main);
+    color: var(--color-text-main);
+    background: white;
+    transition: all 0.3s;
+}
+
+.form-section input::placeholder {
+    color: var(--color-text-secondary);
+    opacity: 0.7;
+}
+
+.form-section input:hover,
+.form-section select:hover {
+    border-color: var(--color-primary);
+}
+
+.form-section input:focus,
+.form-section select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.form-section select {
+    cursor: pointer;
+}
+
+/* ============================================
+   ACCIONES (usando menu)
+   ============================================ */
+.busqueda-acciones {
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    margin-top: var(--spacing-lg);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+    list-style: none;
+}
+
+.btn-buscar,
+.btn-limpiar {
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: var(--border-radius);
+    font: 600 1.1rem var(--font-main);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-buscar {
+    background: var(--color-primary);
+    color: white;
+}
+
+.btn-buscar:hover {
+    background: var(--color-primary-dark);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.btn-buscar:active {
+    transform: translateY(0);
+}
+
+.btn-limpiar {
+    background: transparent;
+    color: var(--color-text-secondary);
+    border: 2px solid var(--color-border);
+}
+
+.btn-limpiar:hover {
+    border-color: var(--color-text-secondary);
+    color: var(--color-text-main);
+    background: var(--color-bg-light);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .form-section {
+        grid-template-columns: 1fr;
+    }
+    
+    .busqueda-acciones {
+        flex-direction: column;
+    }
+    
+    .btn-buscar,
+    .btn-limpiar {
+        width: 100%;
+    }
+}

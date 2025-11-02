@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del Anuncio - Sitio de Anuncios</title>
+    <link rel="stylesheet" type = "text/css" href="../css/anuncio.css" title="Estilo principal">
+    <link rel="stylesheet" type = "text/css" href="../css/styles.css">
+    <link rel="alternate stylesheet" type = "text/css" href="../cssalt/anuncioOsc.css" title="Estilo oscuro">
+        <link rel="alternate stylesheet" type = "text/css" href="../cssContraste/anuncioCont.css" title="Estilo contrastado">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/anuncioLetra.css" title="Estilo letra grande">
+    <link rel ="alternate stylesheet" type="text/css" href="../cssLetra/stylesLetra.css" title="Estilo letra grande">
+    <link rel="stylesheet" type="text/css" href="../cssImprimir/anuncioImprimir.css" media="print">
+    <link rel="alternate stylesheet" type="text/css" href="../cssLetraConst/anuncioContLetra.css" title="Estilo letra grande contrastado">
+
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo-area">
+                <a href="index.html" class="logo-link">
+                    <img src="../icons/logo.png" alt="Logo del sitio" class="logo-img">
+                </a>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">🏡 Inicio</a></li>
+                    <li><a href="busqueda.html">🔍 Buscar</a></li>
+                </ul>
+            </nav>
+
+            <form id="formLogin" action="../html/indexVerificado.html" method="get" class="login-form">
+                <input id="usuario" name="usuario" placeholder="Usuario">
+                <input id="password" name="password" placeholder="Contraseña">
+                <button type="submit" class="btn-login">Login</button>
+                <a href="html/registro.html" class="btn-register">Regístrate</a>
+            </form>
+        </div>
+    </header>
+
+    <main id="main-content" class="detalle-main">
+        <article class="detalle-anuncio">
+            <header class="detalle-header">
+                <h1>Titulo del piso 1</h1>
+            </header>
+
+            <figure class="detalle-imagen-principal">
+                <img src="icons/cactus.jpeg" alt="Imagen principal del anuncio">
+            </figure>
+
+            <section class="detalle-info">
+                <h2>Descripción</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eligendi itaque maxime debitis tenetur, aut, quos dolores labore excepturi, rerum cumque praesentium aliquam sapiente? Aliquid, optio modi. Cumque reprehenderit sequi expedita.</p>
+
+                <dl class="detalle-datos">
+                    <dt>Precio:</dt>
+                    <dd class="precio-destacado">xxxx €</dd>
+                    
+                    <dt>Fecha:</dt>
+                    <dd>xx/xx/xxxx</dd>
+                    
+                    <dt>Ciudad:</dt>
+                    <dd>xxxx</dd>
+                    
+                    <dt>País:</dt>
+                    <dd>xxxx</dd>
+                    
+                    <dt>Tipo:</dt>
+                    <dd>xxxx</dd>
+                </dl>
+
+                <h3>Características</h3>
+                <dl class="caracteristicas">
+                    <dt>Superficie:</dt>
+                    <dd>xxxx m²</dd>
+                    
+                    <dt>Habitaciones:</dt>
+                    <dd>xx</dd>
+                    
+                    <dt>Baños:</dt>
+                    <dd>xx</dd>
+                    
+                    <dt>Planta:</dt>
+                    <dd>xx</dd>
+                    
+                    <dt>Año de construcción:</dt>
+                    <dd>xxxx</dd>
+                </dl>
+            </section>
+
+            <section class="detalle-galeria">
+                <h3>Galería de fotos</h3>
+                <ul class="galeria-grid">
+                    <li>
+                        <figure>
+                            <img src="icons/cactus.jpeg" alt="Foto 1 del anuncio">
+                            <figcaption>Vista 1</figcaption>
+                        </figure>
+                    </li>
+                    <li>
+                        <figure>
+                            <img src="icons/cactus.jpeg" alt="Foto 2 del anuncio">
+                            <figcaption>Vista 2</figcaption>
+                        </figure>
+                    </li>
+                    <li>
+                        <figure>
+                            <img src="icons/cactus.jpeg" alt="Foto 3 del anuncio">
+                            <figcaption>Vista 3</figcaption>
+                        </figure>
+                    </li>
+                    <li>
+                        <figure>
+                            <img src="icons/cactus.jpeg" alt="Foto 4 del anuncio">
+                            <figcaption>Vista 4</figcaption>
+                        </figure>
+                    </li>
+                    <li>
+                        <figure>
+                            <img src="icons/cactus.jpeg" alt="Foto 5 del anuncio">
+                            <figcaption>Vista 5</figcaption>
+                        </figure>
+                    </li>
+                    <li>
+                        <figure>
+                            <img src="icons/cactus.jpeg" alt="Foto 6 del anuncio">
+                            <figcaption>Vista 6</figcaption>
+                        </figure>
+                    </li>
+                </ul>
+            </section>
+
+            <footer class="detalle-acciones">
+                <a href="mensaje.html" class="btn btn-mensaje">Enviar mensaje al vendedor</a>
+            </footer>
+        </article>
+        <script src="../js/registrado.js"></script>
+
+    </main>
+            <!-- Modal error -->
+    <div id="validationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Error de validación</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p id="modal-message">Completa ambos campos antes de enviar el formulario.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer"></footer>
+</body>
+</html>

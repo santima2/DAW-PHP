@@ -1,0 +1,157 @@
+@import url(variablesLetra.css);
+
+/* ============================================
+   RESET Y GLOBALES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text-main);
+    line-height: 1.6;
+    background: var(--color-bg-light);
+    font-size: var(--font-size-base);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+.resultado-main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-sm);
+}
+
+/* ============================================
+   HEADER DE RESULTADOS
+   ============================================ */
+.resultado-header {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.resultado-header h2 {
+    font-size: 3rem; /* Era 2rem - Aumentado 50% */
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.resultado-count {
+    font-size: 1.65rem; /* Era 1.1rem - Aumentado 50% */
+    color: var(--color-text-secondary);
+}
+
+/* ============================================
+   SECCIÓN DE RESULTADOS
+   ============================================ */
+.resultados-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+/* ============================================
+   CARDS DE RESULTADOS
+   ============================================ */
+.resultado-card {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-md);
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s;
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.resultado-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateX(5px);
+    border-color: var(--color-primary);
+}
+
+/* ============================================
+   IMAGEN DEL RESULTADO
+   ============================================ */
+.resultado-imagen {
+    flex-shrink: 0;
+    width: 250px;
+    height: 200px;
+}
+
+.resultado-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+    transition: transform 0.3s;
+}
+
+.resultado-imagen a:hover img {
+    transform: scale(1.05);
+}
+
+/* ============================================
+   CONTENIDO DEL RESULTADO
+   ============================================ */
+.resultado-contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.resultado-titulo a {
+    font-size: 2.25rem; /* Era 1.5rem - Aumentado 50% */
+    color: var(--color-text-main);
+    transition: color 0.3s;
+}
+
+.resultado-titulo a:hover {
+    color: var(--color-primary);
+}
+
+/* ============================================
+   INFORMACIÓN DEL RESULTADO
+   ============================================ */
+.resultado-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xs);
+}
+
+.resultado-info p {
+    font-size: 1.35rem; /* Era 0.9rem - Aumentado 50% */
+    color: var(--color-text-secondary);
+}
+
+.resultado-precio {
+    color: var(--color-primary) !important;
+    font-size: 1.65rem !important; /* Era 1.1rem - Aumentado 50% */
+    font-weight: 600;
+}
+
+/* ============================================
+   DESCRIPCIÓN DEL RESULTADO
+   ============================================ */
+.resultado-descripcion {
+    color: var(--color-text-secondary);
+    margin-top: auto;
+    padding-top: var(--spacing-sm);
+    border-top: 1px solid var(--color-border);
+}

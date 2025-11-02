@@ -1,0 +1,239 @@
+@import url(variablesLetra.css);
+
+/* ============================================
+   RESET Y GLOBALES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--color-text-main);
+    line-height: 1.6;
+    background: var(--color-bg-light);
+    min-height: 100vh;
+    font-size: var(--font-size-base);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ============================================
+   LAYOUT
+   ============================================ */
+.detalle-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: var(--spacing-xl) var(--spacing-sm);
+}
+
+/* ============================================
+   ARTÍCULO DEL ANUNCIO
+   ============================================ */
+.detalle-anuncio {
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-md);
+}
+
+/* ============================================
+   HEADER DEL DETALLE
+   ============================================ */
+.detalle-header h1 {
+    font-size: 3.75rem; /* Era 2.5rem - Aumentado 50% */
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-md);
+    border-bottom: 3px solid var(--color-primary);
+    color: var(--color-text-main);
+}
+
+/* ============================================
+   IMAGEN PRINCIPAL
+   ============================================ */
+.detalle-imagen-principal {
+    margin: var(--spacing-lg) 0;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.detalle-imagen-principal img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* ============================================
+   INFORMACIÓN DEL ANUNCIO
+   ============================================ */
+.detalle-info {
+    margin: var(--spacing-xl) 0;
+}
+
+.detalle-info h2,
+.detalle-info h3 {
+    margin: var(--spacing-lg) 0 var(--spacing-md) 0;
+    color: var(--color-text-main);
+}
+
+.detalle-info h2 {
+    font-size: 2.7rem; /* Era 1.8rem - Aumentado 50% */
+}
+
+.detalle-info h3 {
+    font-size: 2.1rem; /* Era 1.4rem - Aumentado 50% */
+}
+
+.detalle-info > p {
+    margin-bottom: var(--spacing-lg);
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    font-size: var(--font-size-base);
+}
+
+/* ============================================
+   LISTAS DE DEFINICIÓN (dl, dt, dd)
+   ============================================ */
+.detalle-datos,
+.caracteristicas {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--spacing-sm) var(--spacing-lg);
+    padding: var(--spacing-md);
+    background: var(--color-bg-light);
+    border-radius: var(--border-radius);
+    margin: var(--spacing-md) 0;
+    font-size: var(--font-size-base);
+}
+
+.detalle-datos dt,
+.caracteristicas dt {
+    font-weight: 600;
+    color: var(--color-text-secondary);
+}
+
+.detalle-datos dd,
+.caracteristicas dd {
+    margin: 0;
+    color: var(--color-text-main);
+}
+
+.precio-destacado {
+    color: var(--color-primary);
+    font-size: 3rem; /* Era 2rem - Aumentado 50% */
+    font-weight: 700;
+}
+
+/* ============================================
+   GALERÍA
+   ============================================ */
+.detalle-galeria {
+    margin: var(--spacing-xl) 0;
+}
+
+.detalle-galeria h3 {
+    margin-bottom: var(--spacing-lg);
+    font-size: 2.1rem; /* Consistente con otros h3 */
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    list-style: none;
+    padding: 0;
+}
+
+.galeria-grid figure {
+    margin: 0;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s;
+}
+
+.galeria-grid figure:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-4px);
+}
+
+.galeria-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.galeria-grid figcaption {
+    padding: var(--spacing-sm);
+    text-align: center;
+    background: var(--color-bg-light);
+    color: var(--color-text-secondary);
+    font-size: 1.35rem; /* Era 0.9rem - Aumentado 50% */
+}
+
+/* ============================================
+   ACCIONES
+   ============================================ */
+.detalle-acciones {
+    margin-top: var(--spacing-xl);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+    text-align: center;
+}
+
+.btn-mensaje {
+    display: inline-block;
+    background: var(--color-primary);
+    color: white;
+    padding: 1rem 3rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    font-size: 1.65rem; /* Era 1.1rem - Aumentado 50% */
+    transition: all 0.3s;
+}
+
+.btn-mensaje:hover {
+    background: var(--color-primary-dark);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-2px);
+}
+
+.btn-mensaje:active {
+    transform: translateY(0);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .detalle-header h1 {
+        font-size: 2.7rem; /* Era 1.8rem - Aumentado 50% */
+    }
+    
+    .detalle-imagen-principal img {
+        height: 300px;
+    }
+    
+    .galeria-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    
+    .detalle-datos,
+    .caracteristicas {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xs);
+    }
+}

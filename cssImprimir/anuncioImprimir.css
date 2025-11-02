@@ -1,0 +1,235 @@
+@import url(variablesImprimir.css);
+
+/* ============================================
+   CSS PARA IMPRESIÓN - DETALLE ANUNCIO
+   ============================================ */
+
+/* Configuración de página */
+@page {
+    margin: 2cm;
+    size: A4 portrait;
+}
+
+/* Reset de colores - Todo negro sobre blanco */
+* {
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Ocultar elementos innecesarios */
+.main-header,
+header.main-header,
+.header-container,
+.logo-area,
+.logo-link,
+.logo-img,
+.main-nav,
+nav,
+.login-form,
+.main-footer,
+footer.main-footer,
+input[type="text"],
+input[type="password"],
+button,
+.btn-login,
+.btn-register,
+.detalle-acciones,
+.btn-mensaje {
+    display: none !important;
+}
+
+/* Layout principal */
+.detalle-main {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.detalle-anuncio {
+    border: none !important;
+    padding: 0 !important;
+}
+
+/* Header del detalle */
+.detalle-header {
+    page-break-after: avoid;
+    margin-bottom: 0.5cm;
+}
+
+.detalle-header h1 {
+    font-size: 18pt;
+    font-weight: bold;
+    margin: 0 0 0.3cm 0;
+    padding-bottom: 0.3cm;
+    border-bottom: 2pt solid #000 !important;
+    color: #000 !important;
+}
+
+/* Imagen principal */
+.detalle-imagen-principal {
+    margin: 0.5cm 0;
+    page-break-inside: avoid;
+}
+
+.detalle-imagen-principal img {
+    width: 100%;
+    height: auto;
+    max-height: 12cm;
+    object-fit: contain;
+    border: 1pt solid #000;
+}
+
+/* Información del anuncio */
+.detalle-info {
+    margin: 0.5cm 0;
+}
+
+.detalle-info h2,
+.detalle-info h3 {
+    font-size: 14pt;
+    font-weight: bold;
+    margin: 0.5cm 0 0.3cm 0;
+    color: #000 !important;
+    page-break-after: avoid;
+}
+
+.detalle-info h3 {
+    font-size: 13pt;
+}
+
+.detalle-info > p {
+    font-size: 11pt;
+    margin-bottom: 0.5cm;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Listas de definición */
+.detalle-datos,
+.caracteristicas {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.1cm 0.5cm;
+    padding: 0.3cm;
+    border: 1pt solid #000 !important;
+    margin: 0.3cm 0;
+    font-size: 11pt;
+    page-break-inside: avoid;
+}
+
+.detalle-datos dt,
+.caracteristicas dt {
+    font-weight: bold;
+    color: #000 !important;
+}
+
+.detalle-datos dd,
+.caracteristicas dd {
+    margin: 0;
+    color: #000 !important;
+}
+
+.precio-destacado {
+    font-weight: bold !important;
+    font-size: 14pt !important;
+    color: #000 !important;
+}
+
+/* Galería */
+.detalle-galeria {
+    margin: 0.5cm 0;
+    page-break-before: auto;
+}
+
+.detalle-galeria h3 {
+    font-size: 13pt;
+    font-weight: bold;
+    margin: 0.5cm 0 0.3cm 0;
+    page-break-after: avoid;
+}
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.3cm;
+    list-style: none;
+    padding: 0;
+}
+
+.galeria-grid figure {
+    margin: 0;
+    page-break-inside: avoid;
+    border: 1pt solid #000;
+}
+
+.galeria-grid img {
+    width: 100%;
+    height: auto;
+    max-height: 4cm;
+    object-fit: cover;
+    display: block;
+}
+
+.galeria-grid figcaption {
+    padding: 0.2cm;
+    text-align: center;
+    font-size: 9pt;
+    color: #000 !important;
+    border-top: 1pt solid #000;
+}
+
+/* Evitar huérfanas y viudas */
+p, dd, dt, figcaption {
+    widows: 3;
+    orphans: 3;
+}
+
+h1, h2, h3 {
+    page-break-after: avoid;
+    widows: 3;
+    orphans: 3;
+}
+
+/* Evitar que las secciones se rompan mal */
+.detalle-info section,
+.detalle-datos,
+.caracteristicas {
+    page-break-inside: avoid;
+}
+
+/* Información del documento al final */
+.detalle-anuncio::after {
+    content: "Detalle del anuncio - Impreso desde: Sitio de Anuncios";
+    display: block;
+    font-size: 9pt;
+    text-align: center;
+    margin-top: 1cm;
+    padding-top: 0.3cm;
+    border-top: 1pt solid #000;
+    font-style: italic;
+}
+
+/* Ajustes responsive para impresión */
+@media print {
+    /* Forzar salto de página antes de la galería si es necesario */
+    .detalle-galeria {
+        page-break-before: auto;
+    }
+    
+    /* Ajustar galería si hay muchas imágenes */
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

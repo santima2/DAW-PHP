@@ -1,0 +1,163 @@
+/* ============================================
+   CSS PARA IMPRESIÓN - INDEX
+   ============================================ */
+
+/* Configuración de página */
+@page {
+    margin: 2cm;
+    size: A4 portrait;
+}
+
+/* Reset de colores - Todo negro sobre blanco */
+* {
+    color: #000 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Ocultar elementos innecesarios */
+.main-header,
+header,
+.header-container,
+.main-nav,
+nav,
+.login-form,
+.main-footer,
+footer,
+.skip-link,
+.btn,
+.btn-search,
+.btn-login,
+.btn-register,
+.busqueda,
+input[type="search"],
+input[type="text"],
+input[type="password"],
+button {
+    display: none !important;
+}
+
+/* Layout principal */
+main {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Título de la página */
+main::before {
+    content: "Listado de Anuncios";
+    display: block;
+    font-size: 18pt;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 1cm;
+    padding-bottom: 0.5cm;
+    border-bottom: 2pt solid #000;
+}
+
+/* Anuncios */
+.anuncios-index {
+    display: block;
+}
+
+.anuncio {
+    page-break-inside: avoid;
+    border: 1pt solid #000 !important;
+    padding: 0.5cm;
+    margin-bottom: 0.5cm;
+    background: #fff !important;
+}
+
+.anuncio h2 {
+    font-size: 14pt;
+    font-weight: bold;
+    margin: 0 0 0.3cm 0;
+    color: #000 !important;
+}
+
+.anuncio-info {
+    font-size: 11pt;
+    margin: 0.3cm 0;
+    line-height: 1.4;
+}
+
+.anuncio-info span {
+    display: block;
+    margin: 0.1cm 0;
+}
+
+.anuncio-info .precio {
+    font-weight: bold;
+    font-size: 12pt;
+    margin-top: 0.2cm;
+}
+
+/* Enlaces */
+a {
+    color: #000 !important;
+    text-decoration: underline;
+}
+
+/* Mostrar URLs de enlaces importantes */
+.anuncio-link[href]::after {
+    content: " [" attr(href) "]";
+    font-size: 9pt;
+    font-style: italic;
+}
+
+/* Imágenes */
+.anuncio-img {
+    display: block;
+    margin-top: 0.3cm;
+}
+
+.anuncio-img img {
+    max-width: 100%;
+    height: auto;
+    max-height: 5cm;
+    object-fit: contain;
+    border: 1pt solid #000;
+}
+
+/* Evitar huérfanas y viudas */
+p, .anuncio-info {
+    widows: 3;
+    orphans: 3;
+}
+
+h2 {
+    page-break-after: avoid;
+    widows: 3;
+    orphans: 3;
+}
+
+/* Pie de página con información */
+@page {
+    @bottom-right {
+        content: counter(page);
+    }
+}
+
+/* Información al final de la página */
+main::after {
+    content: "Documento impreso desde: [URL del sitio] - Fecha: [automática del navegador]";
+    display: block;
+    font-size: 9pt;
+    text-align: center;
+    margin-top: 1cm;
+    padding-top: 0.3cm;
+    border-top: 1pt solid #000;
+    font-style: italic;
+}
