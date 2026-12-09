@@ -1,0 +1,91 @@
+/* Panel de Últimos Anuncios Visitados - Tema Letra Grande */
+
+.ultimos-anuncios-panel {
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 25px 0;
+}
+
+.panel-titulo {
+    font-size: 1.4em;
+    margin: 0 0 20px 0;
+    color: #2196F3;
+    border-bottom: 2px solid #2196F3;
+    padding-bottom: 12px;
+    font-weight: bold;
+}
+
+.ultimos-anuncios-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.anuncio-mini {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.anuncio-mini:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+.anuncio-mini-link {
+    display: flex;
+    gap: 12px;
+    padding: 12px;
+    text-decoration: none;
+    color: #333;
+}
+
+.anuncio-mini-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+
+.anuncio-mini-info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.anuncio-mini-titulo {
+    font-size: 1.1em;
+    font-weight: bold;
+    margin: 0 0 6px 0;
+    color: #2196F3;
+}
+
+.anuncio-mini-ubicacion {
+    font-size: 1em;
+    color: #666;
+    margin: 0 0 4px 0;
+}
+
+.anuncio-mini-precio {
+    font-size: 1.05em;
+    font-weight: bold;
+    color: #4CAF50;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .anuncio-mini-img {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .anuncio-mini-titulo {
+        font-size: 1em;
+    }
+}

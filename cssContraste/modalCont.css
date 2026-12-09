@@ -1,0 +1,108 @@
+/* Modal styles - Tema Alto Contraste */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+    background-color: #f0f0f0;
+    margin: 15% auto;
+    padding: 20px;
+    border: 3px solid #000;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 5px;
+    color: #000;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #000;
+    padding-bottom: 10px;
+}
+
+.modal-body {
+    padding: 20px 0;
+}
+
+.modal-footer {
+    border-top: 3px solid #000;
+    padding-top: 10px;
+    text-align: right;
+}
+
+.close, .modal-btn, .modal-btn-registro {
+    cursor: pointer;
+    padding: 5px 10px;
+    background-color: #0066cc;
+    color: #ffffff;
+    border: 2px solid #000;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.close {
+    background: none;
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+    border: none;
+}
+
+.close:hover,
+.close-registro:hover {
+    color: #cc0000;
+    font-size: 28px;
+}
+
+.modal-btn:hover,
+.modal-btn-registro:hover {
+    background-color: #004499;
+    color: #ffffff;
+}
+
+.close-registro {
+    cursor: pointer;
+    background: none;
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+    border: none;
+}
+
+.close-busqueda {
+    cursor: pointer;
+    background: none;
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+    border: none;
+}
+
+.close-busqueda:hover {
+    color: #cc0000;
+    font-size: 28px;
+}
+
+.modal-btn-busqueda {
+    cursor: pointer;
+    padding: 5px 10px;
+    background-color: #0066cc;
+    color: #ffffff;
+    border: 2px solid #000;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.modal-btn-busqueda:hover {
+    background-color: #004499;
+    color: #ffffff;
+}

@@ -1,0 +1,160 @@
+/* Configurar Estilo Visual */
+
+.configurar-main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.configurar-contenedor {
+    background: var(--color-surface, white);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.configurar-contenedor header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--color-border, #e0e0e0);
+}
+
+.configurar-contenedor header h1 {
+    margin: 0 0 0.5rem 0;
+}
+
+.configurar-contenedor header p {
+    color: #666;
+    font-size: 1.1em;
+}
+
+.mensaje-exito {
+    background: #d4edda;
+    color: #155724;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #c3e6cb;
+    text-align: center;
+}
+
+.mensaje-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #f5c6cb;
+    text-align: center;
+}
+
+.estilos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.estilo-card {
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.estilo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.estilo-activo {
+    border-color: var(--color-primary, #2196F3);
+    background: #e3f2fd;
+}
+
+.estilo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.estilo-header h2 {
+    margin: 0;
+    font-size: 1.3em;
+}
+
+.badge-activo {
+    background: var(--color-primary, #2196F3);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.85em;
+    font-weight: bold;
+}
+
+.estilo-descripcion {
+    color: #555;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.estilo-preview {
+    background: #f5f5f5;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    font-size: 0.9em;
+}
+
+.form-seleccionar {
+    margin: 0;
+}
+
+.btn-seleccionar, .btn-seleccionado {
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-seleccionar {
+    background: var(--color-primary, #2196F3);
+    color: white;
+}
+
+.btn-seleccionar:hover {
+    background: var(--color-primary-dark, #218838);
+}
+
+.btn-seleccionado {
+    background: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.configurar-footer {
+    margin-top: 2rem;
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--color-border, #e0e0e0);
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #666;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.btn-volver:hover {
+    background: #555;
+}

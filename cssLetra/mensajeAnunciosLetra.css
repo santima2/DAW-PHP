@@ -1,0 +1,188 @@
+/* ============================================
+   PÁGINA: Mensajes de Anuncio - TEMA LETRA GRANDE
+   ============================================ */
+
+/* ============================================
+   LAYOUT PRINCIPAL
+   ============================================ */
+.mensajes-anuncio-main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 var(--spacing-sm);
+}
+
+.mensajes-contenedor {
+    background: var(--color-bg-card);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-xl);
+    box-shadow: var(--shadow-md);
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+.mensajes-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--color-border);
+}
+
+.mensajes-header h1 {
+    margin: 0 0 1rem 0;
+    color: var(--color-text);
+    font-size: 1.8em;
+    line-height: 1.3;
+}
+
+.info-anuncio {
+    background: var(--color-surface);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    border: 1px solid var(--color-border);
+}
+
+.info-anuncio h2 {
+    margin: 0 0 1rem 0;
+    color: var(--color-primary);
+    font-size: 1.4em;
+    line-height: 1.3;
+}
+
+.info-anuncio p {
+    margin: 0.5rem 0;
+    color: var(--color-text-secondary);
+    font-size: 1.1em;
+    line-height: 1.4;
+}
+
+/* ============================================
+   TABLA DE MENSAJES
+   ============================================ */
+.lista-mensajes {
+    margin: 2rem 0;
+    overflow-x: auto;
+}
+
+.mensajes-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--color-surface);
+    font-size: 1.05em;
+}
+
+.mensajes-tabla thead {
+    background: var(--color-primary);
+    color: white;
+}
+
+.mensajes-tabla th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid var(--color-border);
+    font-size: 1.1em;
+}
+
+.mensajes-tabla td {
+    padding: 1rem;
+    border-bottom: 1px solid var(--color-border);
+    vertical-align: top;
+    color: var(--color-text);
+    line-height: 1.5;
+}
+
+.mensajes-tabla tbody tr:hover {
+    background: var(--color-bg-card);
+}
+
+.mensaje-texto {
+    max-width: 450px;
+    line-height: 1.6;
+    word-wrap: break-word;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.mensajes-footer {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid var(--color-border);
+    display: flex;
+    gap: var(--spacing-md);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: var(--color-primary);
+    color: white;
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    transition: background 0.3s ease, transform 0.2s ease;
+    font-weight: 500;
+    font-size: 1.05em;
+}
+
+.btn-volver:hover {
+    background: var(--color-accent);
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   MENSAJE VACÍO
+   ============================================ */
+.lista-mensajes ~ p {
+    text-align: center;
+    color: var(--color-text-secondary);
+    font-style: italic;
+    padding: 2rem 0;
+    font-size: 1.1em;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+    .mensajes-anuncio-main {
+        margin: 1rem auto;
+    }
+    
+    .mensajes-contenedor {
+        padding: var(--spacing-md);
+    }
+    
+    .mensajes-tabla {
+        font-size: 0.95em;
+    }
+    
+    .mensajes-tabla th,
+    .mensajes-tabla td {
+        padding: 0.75rem;
+    }
+    
+    .mensaje-texto {
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    .mensajes-tabla {
+        font-size: 0.9em;
+    }
+    
+    .info-anuncio {
+        padding: 0.75rem;
+    }
+    
+    .mensajes-footer {
+        flex-direction: column;
+    }
+    
+    .btn-volver {
+        width: 100%;
+        text-align: center;
+    }
+}

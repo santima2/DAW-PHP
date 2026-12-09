@@ -1,0 +1,178 @@
+/* Ver Fotos - Tema Alto Contraste */
+
+.fotos-main {
+    max-width: 1400px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.fotos-contenedor {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    border: 3px solid #000;
+}
+
+.fotos-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 3px solid #000;
+}
+
+.fotos-header h1 {
+    color: #0066cc;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.fotos-info-anuncio {
+    background: #f0f0f0;
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+    border: 2px solid #000;
+}
+
+.fotos-info-anuncio h2 {
+    color: #000;
+    font-size: 1.5rem;
+    margin: 0 0 1rem 0;
+    font-weight: 700;
+}
+
+.fotos-info-anuncio p {
+    margin: 0.5rem 0;
+    color: #000;
+    font-weight: 600;
+}
+
+.galeria-fotos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.foto-item {
+    margin: 0;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 3px solid #000;
+}
+
+.foto-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    border-color: #0066cc;
+}
+
+.foto-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.foto-item figcaption {
+    padding: 1rem;
+    text-align: center;
+    font-weight: 700;
+    color: #000;
+    background: #f0f0f0;
+    border-top: 2px solid #000;
+}
+
+.fotos-footer {
+    margin-top: 2rem;
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 3px solid #000;
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #0066cc;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background 0.3s ease;
+    border: 2px solid #000;
+}
+
+.btn-volver:hover {
+    background: #004499;
+}
+
+.btn-registro {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #0066cc;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background 0.3s ease;
+    border: 2px solid #000;
+}
+
+.btn-registro:hover {
+    background: #004499;
+}
+
+@media (max-width: 768px) {
+    .fotos-main {
+        margin: 1rem auto;
+        padding: 0 0.5rem;
+    }
+    
+    .fotos-contenedor {
+        padding: 1.5rem;
+    }
+    
+    .fotos-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .fotos-info-anuncio {
+        padding: 1rem;
+    }
+    
+    .fotos-info-anuncio h2 {
+        font-size: 1.2rem;
+    }
+    
+    .galeria-fotos {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 1rem;
+    }
+    
+    .foto-item img {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .fotos-contenedor {
+        padding: 1rem;
+    }
+    
+    .fotos-header h1 {
+        font-size: 1.3rem;
+    }
+    
+    .galeria-fotos {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    
+    .foto-item img {
+        height: 150px;
+    }
+}

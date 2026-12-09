@@ -1,3 +1,4 @@
+/* Daw-PHP/cssLetra/indexLetra.css (Contenido completo modificado, incluyendo la nueva sección) */
 @import url(variablesLetra.css);
 
 /* ============================================
@@ -47,7 +48,10 @@ main {
     z-index: 100;
     font-size: var(--font-size-base);
 }
-.skip-link:focus { top: 0; }
+
+.skip-link:focus {
+    top: 0;
+}
 
 /* ============================================
    BOTONES
@@ -87,10 +91,67 @@ main {
     border-radius: var(--border-radius);
     font: var(--font-size-base) var(--font-main);
 }
+
 #busquedaInput:focus {
     outline: none;
     box-shadow: 0 0 0 3px var(--color-primary-light);
 }
+
+/* ============================================
+   CONSEJO DESTACADO (NEW SECTION)
+   ============================================ */
+.consejo-destacado {
+    background-color: var(--color-bg-light);
+    padding: var(--spacing-lg);
+    margin: var(--spacing-xl) auto;
+    border: 1px solid var(--color-warning);
+    border-left: 5px solid var(--color-warning);
+    border-radius: var(--border-radius);
+    max-width: 100%;
+    color: var(--color-text-main);
+}
+
+.consejo-destacado h2 {
+    color: var(--color-warning);
+    margin-top: 0;
+    font-size: 2.25rem;
+    /* 1.5rem * 1.5 */
+    border-bottom: 2px solid var(--color-warning);
+    padding-bottom: 12px;
+    margin-bottom: var(--spacing-lg);
+    text-align: center;
+}
+
+.consejo-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.consejo-descripcion {
+    font-size: 1.65rem;
+    /* 1.1rem * 1.5 */
+    font-style: italic;
+    margin-bottom: var(--spacing-lg);
+    padding: 0 15px;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+}
+
+.consejo-meta {
+    display: flex;
+    gap: var(--spacing-xl);
+    font-size: 1.425rem;
+    /* 0.95rem * 1.5 */
+    font-weight: 600;
+}
+
+.consejo-meta strong {
+    font-weight: 700;
+    color: var(--color-text-main);
+}
+
 
 /* ============================================
    ANUNCIOS (INDEX)
@@ -122,8 +183,8 @@ main {
     transition: color 0.3s;
 }
 
-.anuncio-link:hover h2 { 
-    color: var(--color-primary); 
+.anuncio-link:hover h2 {
+    color: var(--color-primary);
 }
 
 .anuncio-info {
@@ -132,8 +193,8 @@ main {
     margin-bottom: var(--spacing-md);
 }
 
-.anuncio-info span { 
-    display: block; 
+.anuncio-info span {
+    display: block;
 }
 
 .anuncio-info .precio {
@@ -150,8 +211,8 @@ main {
     transition: transform 0.3s;
 }
 
-.anuncio-img:hover img { 
-    transform: scale(1.05); 
+.anuncio-img:hover img {
+    transform: scale(1.05);
 }
 
 /* ============================================

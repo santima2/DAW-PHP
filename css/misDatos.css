@@ -1,0 +1,139 @@
+/* Mis Datos Personales */
+
+.misDatos-main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.misDatos-contenedor {
+    background: var(--color-surface, white);
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.misDatos-contenedor header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--color-border, #e0e0e0);
+}
+
+.misDatos-contenedor header h1 {
+    margin: 0 0 0.5rem 0;
+    color: var(--color-primary, #2196F3);
+}
+
+.misDatos-contenedor header p {
+    color: #666;
+    font-size: 1em;
+}
+
+.mensaje-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #f5c6cb;
+    text-align: center;
+}
+
+.form-misDatos {
+    margin: 0;
+}
+
+.form-misDatos fieldset {
+    border: 1px solid var(--color-border, #e0e0e0);
+    border-radius: 5px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-misDatos legend {
+    color: var(--color-primary, #2196F3);
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 0 0.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 1rem;
+    align-items: center;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #333;
+}
+
+.form-group input,
+.form-group select {
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 0.95em;
+    background-color: #f5f5f5;
+    color: #555;
+}
+
+.form-group input:disabled,
+.form-group select:disabled {
+    background-color: #f5f5f5;
+    color: #555;
+    cursor: not-allowed;
+}
+
+.form-acciones {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--color-border, #e0e0e0);
+}
+
+.btn-guardar {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: bold;
+    margin-right: 1rem;
+}
+
+.btn-guardar:hover {
+    background: #218838;
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #666;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-volver:hover {
+    background: #555;
+}
+
+@media (max-width: 600px) {
+    .form-group {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    
+    .form-misDatos fieldset {
+        padding: 1rem;
+    }
+}

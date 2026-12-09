@@ -80,6 +80,17 @@ body {
     transform: scale(1.07);
 }
 
+/* Links de opciones en áreas internas (menús de usuario, servicios) */
+.link-opcion {
+    color: #00cc66;
+    text-decoration: none;
+    font-weight: 600;
+}
+.link-opcion:hover {
+    color: #00994d;
+    text-decoration: underline;
+}
+
 /* ======== LOGIN FORM ======== */
 .login-form {
     display: flex;

@@ -33,7 +33,7 @@ a {
    LAYOUT
    ============================================ */
 .registro-main {
-    max-width: 900px; /* Era 700px - Aumentado para acomodar letra grande */
+    max-width: 650px; /* Ajustado para acomodar letra grande */
     margin: 0 auto;
     padding: var(--spacing-xl) var(--spacing-sm);
 }

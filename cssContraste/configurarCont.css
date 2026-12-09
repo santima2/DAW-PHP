@@ -1,0 +1,186 @@
+/* Configurar Estilo Visual - Tema Alto Contraste */
+
+.configurar-main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.configurar-contenedor {
+    background: #f0f0f0;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    color: #000;
+    border: 2px solid #000;
+}
+
+.configurar-contenedor header {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid #000;
+}
+
+.configurar-contenedor header h1 {
+    margin: 0 0 0.5rem 0;
+    color: #000;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.configurar-contenedor header p {
+    color: #000;
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.mensaje-exito {
+    background: #00cc00;
+    color: #000;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    border: 3px solid #000;
+    text-align: center;
+    font-weight: bold;
+}
+
+.mensaje-error {
+    background: #ff0000;
+    color: #ffffff;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    border: 3px solid #000;
+    text-align: center;
+    font-weight: bold;
+}
+
+.estilos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.estilo-card {
+    background: #ffffff;
+    border: 2px solid #000;
+    border-radius: 8px;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    color: #000;
+}
+
+.estilo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+.estilo-activo {
+    border-color: #0066cc;
+    background: #e6f2ff;
+    border-width: 2px;
+}
+
+.estilo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.estilo-header h2 {
+    margin: 0;
+    font-size: 1.4em;
+    color: #000;
+    font-weight: bold;
+}
+
+.badge-activo {
+    background: #0066cc;
+    color: #ffffff;
+    padding: 0.3rem 0.9rem;
+    border-radius: 12px;
+    font-size: 0.9em;
+    font-weight: bold;
+    border: 1px solid #000;
+}
+
+.estilo-descripcion {
+    color: #000;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    font-weight: bold;
+}
+
+.estilo-preview {
+    background: #f5f5f5;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    font-size: 1em;
+    border: 1px solid #000;
+    color: #000;
+    font-weight: bold;
+}
+
+.form-seleccionar {
+    margin: 0;
+}
+
+.btn-seleccionar, .btn-seleccionado {
+    width: 100%;
+    padding: 0.85rem;
+    border: 2px solid #000;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-seleccionar {
+    background: #0066cc;
+    color: #ffffff;
+}
+
+.btn-seleccionar:hover {
+    background: #004499;
+    color: #ffffff;
+    border: 2px solid #000;
+}
+
+.btn-seleccionado {
+    background: #cccccc;
+    color: #000;
+    cursor: not-allowed;
+    border: 1px solid #000;
+}
+
+.configurar-footer {
+    margin-top: 2rem;
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 2px solid #000;
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 0.85rem 1.5rem;
+    background: #0066cc;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    border: 2px solid #000;
+    font-size: 1.1em;
+}
+
+.btn-volver:hover {
+    background: #004499;
+    color: #ffffff;
+    border: 2px solid #000;
+}

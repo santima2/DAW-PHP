@@ -1,3 +1,4 @@
+/* Daw-PHP/css/index.css (Contenido completo modificado, incluyendo la nueva sección) */
 @import url(variables.css);
 
 /* ============================================
@@ -29,7 +30,7 @@ a {
    LAYOUT
    ============================================ */
 main {
-    max-width: 1200px;
+    width: 95%;
     margin: 0 auto;
     padding: var(--spacing-xl) var(--spacing-sm);
 }
@@ -45,11 +46,15 @@ main {
     padding: var(--spacing-sm);
     z-index: 100;
 }
-.skip-link:focus { top: 0; }
+
+.skip-link:focus {
+    top: 0;
+}
 
 /* ============================================
    BOTONES
    ============================================ */
+.btn-primary,
 .btn-search {
     background: var(--color-primary);
     color: white;
@@ -59,8 +64,11 @@ main {
     font: 600 1rem var(--font-main);
     cursor: pointer;
     transition: all 0.3s;
+    display: inline-block;
+    text-decoration: none;
 }
 
+.btn-primary:hover,
 .btn-search:hover {
     background: var(--color-primary-dark);
     box-shadow: 0 4px 8px var(--color-shadow);
@@ -85,9 +93,171 @@ main {
     border-radius: var(--border-radius);
     font: 1rem var(--font-main);
 }
+
 #busquedaInput:focus {
     outline: none;
     box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+/* ============================================
+   ANUNCIO DESTACADO / RECOMENDADO
+   ============================================ */
+/* ============================================
+   ANUNCIO DESTACADO / RECOMENDADO
+   ============================================ */
+.anuncio-destacado {
+    background-color: var(--color-bg-light);
+    padding: var(--spacing-md);
+    margin: var(--spacing-lg) auto;
+    border: 1px solid #88c999;
+    /* Verde sutil */
+    border-radius: var(--border-radius);
+    max-width: 1200px;
+}
+
+.anuncio-destacado h2 {
+    color: #88c999;
+    /* Verde sutil */
+    margin-top: 0;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #88c999;
+    /* Verde sutil */
+    padding-bottom: 10px;
+    margin-bottom: var(--spacing-md);
+}
+
+.destacado-content {
+    display: flex;
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+    align-items: start;
+}
+
+.destacado-img {
+    flex: 0 0 250px;
+}
+
+.destacado-img img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--border-radius-sm);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s;
+}
+
+.destacado-img:hover img {
+    transform: scale(1.02);
+}
+
+.destacado-info {
+    flex: 1;
+}
+
+.destacado-info h3 {
+    margin: 0 0 10px 0;
+}
+
+.destacado-info h3 a {
+    text-decoration: none;
+    color: var(--color-text-main);
+    font-size: 1.3rem;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.destacado-info h3 a:hover {
+    color: #88c999;
+    /* Verde sutil */
+}
+
+.destacado-quote {
+    font-style: italic;
+    color: var(--color-text-secondary);
+    border-left: 4px solid #88c999;
+    /* Verde sutil */
+    padding-left: var(--spacing-md);
+    margin: var(--spacing-md) 0;
+    background: var(--color-bg-card);
+    padding: var(--spacing-sm);
+    border-radius: 0 var(--border-radius-sm) var(--border-radius-sm) 0;
+}
+
+.destacado-quote footer {
+    margin-top: 5px;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.destacado-action {
+    margin-top: var(--spacing-md);
+}
+
+.destacado-price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--color-success);
+    margin: 10px 0;
+}
+
+.destacado-meta {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+}
+
+/* ============================================
+   CONSEJO DESTACADO (NEW SECTION)
+   ============================================ */
+.consejo-destacado {
+    background-color: #f8f9fa;
+    /* Lighter than main bg */
+    padding: var(--spacing-md);
+    margin: var(--spacing-lg) auto;
+    border: 1px solid #2e7d32;
+    /* Verde oscuro */
+    border-left: 5px solid #2e7d32;
+    /* Verde oscuro */
+    border-radius: var(--border-radius);
+    max-width: 100%;
+    color: var(--color-text-main);
+}
+
+.consejo-destacado h2 {
+    color: #2e7d32;
+    /* Verde oscuro */
+    margin-top: 0;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #2e7d32;
+    /* Verde oscuro */
+    padding-bottom: 10px;
+    margin-bottom: var(--spacing-md);
+    text-align: center;
+}
+
+.consejo-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.consejo-descripcion {
+    font-size: 1.1rem;
+    font-style: italic;
+    margin-bottom: var(--spacing-md);
+    padding: 0 10px;
+    color: var(--color-text-secondary);
+}
+
+.consejo-meta {
+    display: flex;
+    gap: var(--spacing-lg);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.consejo-meta strong {
+    font-weight: 700;
+    color: var(--color-text-main);
 }
 
 /* ============================================
@@ -95,7 +265,7 @@ main {
    ============================================ */
 .anuncios-index {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: var(--spacing-lg);
 }
 
@@ -120,8 +290,8 @@ main {
     transition: color 0.3s;
 }
 
-.anuncio-link:hover h2 { 
-    color: var(--color-primary); 
+.anuncio-link:hover h2 {
+    color: var(--color-primary);
 }
 
 .anuncio-info {
@@ -130,8 +300,8 @@ main {
     margin-bottom: var(--spacing-md);
 }
 
-.anuncio-info span { 
-    display: block; 
+.anuncio-info span {
+    display: block;
 }
 
 .anuncio-info .precio {
@@ -148,7 +318,6 @@ main {
     transition: transform 0.3s;
 }
 
-.anuncio-img:hover img { 
-    transform: scale(1.05); 
+.anuncio-img:hover img {
+    transform: scale(1.05);
 }
-

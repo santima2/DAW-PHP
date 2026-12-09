@@ -1,0 +1,172 @@
+/* Configurar Estilo Visual - Tema Letra Grande */
+
+.configurar-main {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.configurar-contenedor {
+    background: #fefefe;
+    border-radius: 8px;
+    padding: 2.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.configurar-contenedor header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid #ddd;
+}
+
+.configurar-contenedor header h1 {
+    margin: 0 0 0.5rem 0;
+    font-size: 2.2rem;
+}
+
+.configurar-contenedor header p {
+    color: #555;
+    font-size: 1.3em;
+}
+
+.mensaje-exito {
+    background: #d4edda;
+    color: #155724;
+    padding: 1.2rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #c3e6cb;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.mensaje-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 1.2rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #f5c6cb;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.estilos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 2rem;
+    margin: 2.5rem 0;
+}
+
+.estilo-card {
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.estilo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.estilo-activo {
+    border-color: #2196F3;
+    background: #e3f2fd;
+}
+
+.estilo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.estilo-header h2 {
+    margin: 0;
+    font-size: 1.6em;
+    font-weight: bold;
+}
+
+.badge-activo {
+    background: #2196F3;
+    color: white;
+    padding: 0.35rem 1rem;
+    border-radius: 12px;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.estilo-descripcion {
+    color: #666;
+    margin-bottom: 1.2rem;
+    line-height: 1.7;
+    font-size: 1.1em;
+}
+
+.estilo-preview {
+    background: #f5f5f5;
+    padding: 1.2rem;
+    border-radius: 5px;
+    margin-bottom: 1.5rem;
+    font-size: 1em;
+}
+
+.form-seleccionar {
+    margin: 0;
+}
+
+.btn-seleccionar, .btn-seleccionado {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-seleccionar {
+    background: #2196F3;
+    color: white;
+}
+
+.btn-seleccionar:hover {
+    background: #1976D2;
+}
+
+.btn-seleccionado {
+    background: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.configurar-footer {
+    margin-top: 2.5rem;
+    text-align: center;
+    padding-top: 1.5rem;
+    border-top: 2px solid #ddd;
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background: #666;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+    font-weight: bold;
+    font-size: 1.15em;
+}
+
+.btn-volver:hover {
+    background: #555;
+}
